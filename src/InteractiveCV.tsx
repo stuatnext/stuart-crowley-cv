@@ -19,7 +19,7 @@ const LOCATIONS = [
     name: 'United States',
     coords: [-74.0, 40.7],
     period: '2025–26',
-    roles: ['NEXTPredict – launched in New York, October 2026', '1,600+ people on site at the first edition'],
+    roles: ['NEXTPredict – launched in New York, October 2026', '2,200+ registered, 1,600+ on site at the first edition'],
   },
   {
     name: 'Singapore',
@@ -763,9 +763,9 @@ function SignatureWins({ isMobile }) {
           </motion.div>
 
           <motion.div {...rise(1)} style={{ background: '#1A1515', color: '#fff', borderRadius: 12, padding: isMobile ? '26px 22px' : '34px 32px', minWidth: 0 }}>
-            <div style={{ ...big, fontSize: isMobile ? 62 : 84 }}><Counter to={1600} suffix="+" /></div>
-            <h3 style={{ fontSize: isMobile ? 18 : 20, fontWeight: 700, lineHeight: 1.25, margin: '16px 0 8px' }}>Launched a new summit in New York</h3>
-            <p style={{ fontSize: 14, lineHeight: 1.65, color: '#CFC4C4', margin: 0 }}>Wrote the go-to-market plan, pricing and revenue model for NEXTPredict, then helped fill the room: 1,600+ people from 1,000+ companies at the first edition, October 2026.</p>
+            <div style={{ ...big, fontSize: isMobile ? 62 : 84 }}><Counter to={2200} suffix="+" /></div>
+            <h3 style={{ fontSize: isMobile ? 18 : 20, fontWeight: 700, lineHeight: 1.25, margin: '16px 0 8px' }}>Registered for the summit I launched in New York</h3>
+            <p style={{ fontSize: 14, lineHeight: 1.65, color: '#CFC4C4', margin: 0 }}>Wrote the go-to-market plan, pricing and revenue model for NEXTPredict, then helped fill the room: 1,600+ people from 1,000+ companies and 47 countries came to the first edition in October 2026, 65% of them director level or above.</p>
             <WinChips dark items={['5 sponsorships opened', '16 speakers sourced', '340+ registrations via my codes', 'AI agents panel moderator']} />
           </motion.div>
         </div>
@@ -907,12 +907,12 @@ export default function App() {
 
       <div style={{ marginLeft: isMobile ? 0 : -20, width: isMobile ? '100%' : 'calc(100% + 20px)' }}>
         <Role defaultOpen={true} isMobile={isMobile} company="NEXT.io" title="Commercial Director" dates="Oct 2025 – Present" location="Singapore (remote)"
-          results={['€60K → €100K+ ACV', '€7M+ pipeline', '1,600+ at New York launch', '16 people, 3 teams']}
+          results={['€60K → €100K+ ACV', '€7M+ pipeline', '2,200+ registered, New York launch', '16 people, 3 teams']}
           context="Promoted from Head of Media to establish and lead the company's first formal Commercial Department, reporting directly to the Managing Director. Direct reports have included the Sales Director, Marketing Director, Growth Marketing Manager, Community Manager, and CRM Specialist."
           bullets={[
             'ACV & Margin Growth: Took average contract value from €60K to €100K+ (65%+) by overhauling pricing strategy and introducing tiered discount authorities, with an estimated 18% blended margin uplift.',
             'Pipeline & Revenue Scale: Rebuilt CRM architecture to cleanly track and forecast a multi-vertical, €7M+ pipeline spanning Events, Media, and Community.',
-            'New Category Launch: Architected the full GTM for NEXTPredict, NEXT.io\'s institutional prediction-markets summit in New York: positioning, phased pricing ladder, two-layer revenue model, competitor benchmarking, and launch plan. The first edition in October 2026 brought in 1,600+ people from 1,000+ companies.',
+            'New Category Launch: Architected the full GTM for NEXTPredict, NEXT.io\'s institutional prediction-markets summit in New York: positioning, phased pricing ladder, two-layer revenue model, competitor benchmarking, and launch plan. The first edition in October 2026 drew 2,200+ registrations and 1,600+ people on site from 1,000+ companies and 47 countries.',
             'In the Trenches: Personally opened five NEXTPredict sponsorships, sourced 16 speakers and moderators, brought in 340+ registrations through my own codes, and moderated the panel on AI agents as market participants.',
             '2027 Commercial Plan: Rebuilt the commercial offer across 11 revenue lines, with interactive rate-card sites for the 2027 portfolio, ROI calculators, and a live reservations board for the sales team.',
             'Autonomous AI Demand Engine: Designed and built a Claude-powered outreach engine that runs unattended every weekday: reconciling the mailbox against a living prospect ledger, scoring and selecting targets, researching personalised hooks from live sources, drafting voice-calibrated emails behind an automated linter, and shipping a daily sales brief with warm-reply handoff packets on a 24-hour SLA. Its market map now covers 2,100+ companies and 1,000+ people.',

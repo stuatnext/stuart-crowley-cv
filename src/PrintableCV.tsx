@@ -55,7 +55,7 @@ export default function PrintableCV() {
           <div className="wins">
             {[
               ['€5M+', 'Built NEXT.io\'s most profitable division, growing Media 3× in 18 months'],
-              ['1,600+', 'People from 1,000+ companies at the first NEXTPredict summit in New York'],
+              ['2,200+', 'Registered for the summit I launched in New York, with 1,600+ on site'],
               ['65%+', 'Growth in average contract value, from €60K to €100K+, with better margins'],
               ['10+', 'AI systems designed, shipped and run hands-on, including nine AI agents'],
               ['40,000+', 'CRM record updates made in a day by a cleaning agent I built'],
@@ -136,8 +136,8 @@ export default function PrintableCV() {
               <li>
                 <strong>New Category Launch:</strong> Architected the full GTM for NEXTPredict, NEXT.io's
                 institutional prediction-markets summit in New York: positioning, phased pricing ladder and
-                two-layer revenue model. The first edition (Oct 2026) brought in{' '}
-                <strong>1,600+ people from 1,000+ companies</strong>. Personally opened five sponsorships, sourced
+                two-layer revenue model. The first edition (Oct 2026) drew{' '}
+                <strong>2,200+ registrations and 1,600+ people on site from 1,000+ companies</strong>. Personally opened five sponsorships, sourced
                 16 speakers and moderators, and brought in 340+ registrations.
               </li>
               <li>
