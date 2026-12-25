@@ -92,10 +92,21 @@
   border-bottom: 1px solid #E2D9D0;
   padding-bottom: 3px;
   margin-bottom: 8px;
+  break-after: avoid;
 }
 
 .profile p { margin: 0 0 6px; color: #2A2020; }
 .profile p:last-child { margin-bottom: 0; }
+
+/* ── Signature wins ── */
+.wins {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px 14px;
+}
+.win { break-inside: avoid; }
+.win-number { font-size: 15pt; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; color: #7A2535; }
+.win-text { font-size: 8.6pt; line-height: 1.4; color: #3A3030; margin-top: 1px; }
 
 /* ── Competencies ── */
 .competencies {
@@ -114,6 +125,9 @@
   break-inside: avoid;
 }
 .role:last-child { margin-bottom: 0; }
+/* The current role is long, so it may run over a page break between bullets */
+.role-splits { page-break-inside: auto; break-inside: auto; }
+.role-achievements li { break-inside: avoid; }
 
 .role-header {
   display: flex;

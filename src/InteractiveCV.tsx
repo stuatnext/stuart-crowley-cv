@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, useInView, AnimatePresence, useScroll, useTransform } from 'framer-motion';
-import { Mail, Phone, Linkedin, ExternalLink, MapPin, ChevronDown, ChevronUp, ArrowRight, Search, Command, Briefcase, Download, Globe, ShieldCheck } from 'lucide-react';
+import { Mail, Phone, Linkedin, ExternalLink, MapPin, ChevronDown, ChevronUp, ArrowRight, Search, Command, Briefcase, Download, Globe, ShieldCheck, Trophy } from 'lucide-react';
 
 const LOCATIONS = [
   {
@@ -18,14 +18,14 @@ const LOCATIONS = [
   {
     name: 'United States',
     coords: [-74.0, 40.7],
-    period: '2025',
-    roles: ['NEXT.io – Prediction Markets vertical', 'New York launch GTM & revenue model'],
+    period: '2025–26',
+    roles: ['NEXTPredict – launched in New York, October 2026', '1,600+ people on site at the first edition'],
   },
   {
     name: 'Singapore',
     coords: [103.8, 1.35],
-    period: 'EP Holder (2020)',
-    roles: ['W.Media – APAC P&L $1.5M', 'Microgaming – APAC P&L $2.5M', 'CloserStill – APAC bridge'],
+    period: 'Home base · 2019–22 and now',
+    roles: ['Living here now', 'NEXT.io – Commercial Director', 'Strait Up Growth – Founder', 'W.Media – APAC P&L $1.5M', 'Microgaming – APAC P&L $2.5M', 'CloserStill – APAC bridge'],
   },
   {
     name: 'Taiwan',
@@ -107,6 +107,49 @@ const SYSTEMS_DATA = [
     description: 'A lossless intelligence pipeline ingests the category\'s daily signal — news, social, regulatory filings — into canonical registries of every company, person, and theme seen; it routes net-new names to outreach, drafts voice-calibrated LinkedIn content, and learns which formats convert from logged post performance.',
     stack: 'Intel ingestion · Registry accumulation · Conversion-learning loop',
   },
+];
+
+SYSTEMS_DATA.push(
+  {
+    name: 'Commercial Command Centre',
+    tagline: 'Nine AI agents working behind one commercial plan',
+    description: 'The 2027 plan, reservations board, pricing and seller numbers in one place, worked by a team of nine specialised agents: deals, market intelligence, demand, sales enablement, brochures, event teams, inbox, content review and quality control. Each has a written brief and its own learning log. Their drafts are scored against real past corrections, and nothing goes out without a human yes.',
+    stack: 'Multi-agent design · Evals · Human send gate · React · HubSpot',
+  },
+  {
+    name: 'CRM Cleaning Agent',
+    tagline: '40,000+ record updates in a single day',
+    description: 'A HubSpot agent that finds and fixes bad data. It standardised countries, names, owners and company types, tiered accounts, and moved 22,000+ past event registrations into a proper data model. Reversible fixes run on their own with a full audit log; merges and deletions wait for human approval. It then runs nightly to keep the base clean.',
+    stack: 'HubSpot API · Node.js · Propose-then-approve safety model · Nightly runs',
+  },
+  {
+    name: 'Launch War Room',
+    tagline: 'One live page for a whole event launch',
+    description: 'Sponsorship pipeline, ticket sales, speakers and team updates for the New York launch on one page, refreshed daily from HubSpot and Bizzabo. A weekly run turned 120+ recorded calls into market briefings for leadership and marketing, published behind encryption.',
+    stack: 'HubSpot · Bizzabo · Monday.com · Fathom · AES-256 encryption',
+  },
+);
+
+const ALSO_BUILT = [
+  { name: 'Market Intelligence Hub', note: 'Tracks a whole category across news and social, refreshed every six hours' },
+  { name: '2027 Rate Card Sites', note: 'Interactive brochures with ROI calculators and a present mode for sales calls' },
+  { name: 'Speaker Manager', note: 'A custom app on top of Monday.com for running conference line-ups' },
+  { name: 'Personal Brand Engine', note: 'Turns raw notes into channel-ready content and tracks what leads to conversations' },
+];
+
+const AI_STATS = [
+  { value: 10,    suffix: '+', label: 'AI systems and tools built' },
+  { value: 1300,  suffix: '+', label: 'Updates shipped' },
+  { value: 10000, suffix: '+', label: 'Automated runs' },
+  { value: 9,     suffix: '',  label: 'Specialised AI agents' },
+];
+
+/* ── Signature wins ───────────────────────────────────────── */
+const EARLIER_WINS = [
+  { value: '300%+', label: 'web traffic growth', co: 'W.Media, Singapore' },
+  { value: '135%',  label: 'LinkedIn follower uplift', co: 'CloserStill Media' },
+  { value: '120%',  label: 'website traffic growth', co: 'CloserStill Media' },
+  { value: '35%',   label: 'regional conversion uplift', co: 'Microgaming, APAC' },
 ];
 
 const HEADSHOT = './headshot.jpg';
@@ -329,10 +372,11 @@ function CmdKModal({ isOpen, setIsOpen }) {
   if (!isOpen) return null;
 
   const actions = [
-    { icon: <Mail size={16} />, label: 'Discuss SG EP Sponsorship', action: () => window.location.href = "mailto:scrowley194@gmail.com?subject=Singapore Opportunity" },
+    { icon: <Mail size={16} />, label: 'Discuss a Singapore Opportunity', action: () => window.location.href = "mailto:scrowley194@gmail.com?subject=Singapore Opportunity" },
     { icon: <Globe size={16} />, label: 'Inquire about Fractional Consulting', action: () => window.open('https://straitupgrowth.com', '_blank') },
     { icon: <Linkedin size={16} />, label: 'Connect on LinkedIn', action: () => window.open('https://linkedin.com/in/stuart-crowley-b2b561104', '_blank') },
     { icon: <Download size={16} />, label: 'Download PDF CV', action: () => { setIsOpen(false); const a = document.createElement('a'); a.href = PDF_URL; a.download = 'Stuart-Crowley-CV.pdf'; document.body.appendChild(a); a.click(); a.remove(); } },
+    { icon: <Trophy size={16} />, label: 'See Signature Wins', action: () => { setIsOpen(false); document.getElementById('wins')?.scrollIntoView({behavior: 'smooth'}); } },
     { icon: <Briefcase size={16} />, label: 'View Experience', action: () => { setIsOpen(false); document.getElementById('experience')?.scrollIntoView({behavior: 'smooth'}); } },
   ];
 
@@ -523,6 +567,14 @@ function SystemsShowcase({ isMobile }) {
         <h3 style={{ fontSize: 9.5, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.2em', color: OX }}>Systems Built at NEXT.io</h3>
       </div>
       <p style={{ fontSize: 12, color: SOFT, marginBottom: 20, paddingLeft: 30 }}>Production AI systems designed, built, and operated hands-on — not commissioned</p>
+      <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr 1fr' : 'repeat(4, 1fr)', background: '#1A1515', borderRadius: 10, padding: isMobile ? '8px 4px' : '10px 6px', marginBottom: 12 }}>
+        {AI_STATS.map(st => (
+          <div key={st.label} style={{ padding: isMobile ? '14px 14px' : '16px 16px', minWidth: 0 }}>
+            <div style={{ fontFamily: "'Anton', sans-serif", fontSize: isMobile ? 28 : 32, color: '#fff', lineHeight: 1 }}><Counter to={st.value} suffix={st.suffix} /></div>
+            <div style={{ fontSize: 11.5, color: '#B8ABAB', marginTop: 8, lineHeight: 1.35 }}>{st.label}</div>
+          </div>
+        ))}
+      </div>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
         {SYSTEMS_DATA.map((sys, i) => (
           <motion.div
@@ -541,6 +593,16 @@ function SystemsShowcase({ isMobile }) {
           </motion.div>
         ))}
       </div>
+      <div style={{ fontSize: 12.5, fontWeight: 700, color: TEXT, margin: '22px 0 10px' }}>Also built</div>
+      <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : '1fr 1fr', gap: 12 }}>
+        {ALSO_BUILT.map(a => (
+          <div key={a.name} style={{ background: '#FDFAF7', border: `1px solid ${BORDER}`, borderRadius: 10, padding: '14px 16px', minWidth: 0 }}>
+            <div style={{ fontSize: 13.5, fontWeight: 700, color: TEXT }}>{a.name}</div>
+            <div style={{ fontSize: 12.5, color: MUTED, lineHeight: 1.55, marginTop: 4 }}>{a.note}</div>
+          </div>
+        ))}
+      </div>
+      <p style={{ fontSize: 11, color: SOFT, margin: '12px 0 0' }}>Built with Claude Code. Counts from GitHub, December 2026.</p>
     </div>
   );
 }
@@ -564,7 +626,7 @@ function Counter({ to, prefix = '', suffix = '', decimals = 0 }) {
     return () => clearInterval(timer);
   }, [inView, to, decimals]);
 
-  return <span ref={ref}>{prefix}{decimals > 0 ? val.toFixed(decimals) : Math.round(val)}{suffix}</span>;
+  return <span ref={ref}>{prefix}{decimals > 0 ? val.toFixed(decimals) : Math.round(val).toLocaleString('en-GB')}{suffix}</span>;
 }
 
 /* ── Career trajectory showstopper ───────────────────────── */
@@ -574,7 +636,7 @@ const MILESTONES = [
   { x: 365, y: 90,  year: '2021', co: 'Microgaming',     loc: 'Singapore',   metric: '$2.5M P&L · Team of 8' },
   { x: 505, y: 72,  year: '2022', co: 'CloserStill',     loc: 'London & SG', metric: 'Global Tech Portfolio' },
   { x: 660, y: 38,  year: '2024', co: 'NEXT.io',         loc: 'Head of Media', metric: '€5M+ division' },
-  { x: 825, y: 12,  year: '2026', co: 'NEXT.io / Strait Up', loc: 'Comm. Director', metric: '€7M+ pipeline', current: true },
+  { x: 825, y: 12,  year: '2026', co: 'NEXT.io / Strait Up', loc: 'Comm. Director', metric: '€7M+ pipeline · NY launch', current: true },
 ];
 
 const LINE = `M 55,155 C 105,148 155,132 195,128 C 265,122 310,95 365,90 C 420,85 465,75 505,72 C 560,67 610,44 660,38 C 720,28 775,14 825,12`;
@@ -656,6 +718,85 @@ function StatCard({ value, label, prefix = '', suffix = '', decimals = 0, sub, i
   );
 }
 
+/* ── Signature wins section ───────────────────────────────── */
+function WinChips({ items, dark = false }) {
+  return (
+    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 20 }}>
+      {items.map(t => (
+        <span key={t} style={{ fontSize: 12, fontWeight: 600, lineHeight: 1.3, padding: '6px 11px', borderRadius: 6, color: dark ? '#fff' : '#4A3D3D', background: dark ? 'rgba(255,255,255,0.13)' : '#F4ECEC' }}>{t}</span>
+      ))}
+    </div>
+  );
+}
+
+function SignatureWins({ isMobile }) {
+  const ref = useRef(null);
+  const inView = useInView(ref, { once: true, margin: '-40px' });
+  const big = { fontFamily: "'Anton', sans-serif", letterSpacing: '-0.01em', lineHeight: 0.95 };
+  const rise = (i) => ({
+    initial: { opacity: 0, y: 18 },
+    animate: inView ? { opacity: 1, y: 0 } : {},
+    transition: { duration: 0.5, delay: i * 0.08, ease: [0.16, 1, 0.3, 1] },
+  });
+  const small = [
+    { stat: <Counter to={65} suffix="%+" />, title: 'Bigger deals, better margins', text: 'Took average contract value from €60K to €100K+ and replaced gut-feel discounts with clear authority levels. Estimated 18% margin uplift.' },
+    { stat: <Counter to={10} suffix="+" />, title: 'AI systems I built myself', text: 'Outreach, CRM cleaning, market intelligence, a launch war room and a team of nine AI agents. Designed, shipped and run hands-on.' },
+    { stat: <Counter to={5} />, title: 'Teams led at NEXT.io', text: 'Media, Sales, Marketing, CRM and Relationships. Today that is 16 people across three teams, with the first formal OKRs and KPIs the company has had.' },
+  ];
+
+  return (
+    <section id="wins" ref={ref} style={{ width: '100%', overflow: 'hidden', background: BG, scrollMarginTop: 60 }}>
+      <div style={{ maxWidth: 1100, margin: '0 auto', padding: isMobile ? '44px 20px' : '64px 56px' }}>
+        <h2 style={{ fontFamily: "'Anton', sans-serif", fontWeight: 400, fontSize: isMobile ? 34 : 46, lineHeight: 1.02, textTransform: 'uppercase', letterSpacing: '-0.005em', margin: 0, color: TEXT }}>
+          Signature <span style={{ color: OX }}>wins</span>
+        </h2>
+        <p style={{ fontSize: isMobile ? 14.5 : 15.5, color: MUTED, lineHeight: 1.6, margin: '12px 0 28px', maxWidth: 620 }}>
+          Commercial leader, launch operator and hands-on AI builder, in one person.
+        </p>
+
+        <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : '1fr 1fr', gap: 14 }}>
+          <motion.div {...rise(0)} style={{ background: OX, color: '#fff', borderRadius: 12, padding: isMobile ? '26px 22px' : '34px 32px', minWidth: 0 }}>
+            <div style={{ ...big, fontSize: isMobile ? 62 : 84 }}><Counter to={5} prefix="€" suffix="M+" /></div>
+            <h3 style={{ fontSize: isMobile ? 18 : 20, fontWeight: 700, lineHeight: 1.25, margin: '16px 0 8px' }}>Built NEXT.io's most profitable division</h3>
+            <p style={{ fontSize: 14, lineHeight: 1.65, color: 'rgba(255,255,255,0.86)', margin: 0 }}>Tripled Media to €5M+ annualised revenue in 18 months, led by an SEO affiliate channel worth €400K to €500K a month and a new research line selling to enterprise. That earned the promotion to Commercial Director.</p>
+            <WinChips dark items={['3× in 18 months', '€400K–€500K a month from affiliate', '€80K–€100K+ research deals']} />
+          </motion.div>
+
+          <motion.div {...rise(1)} style={{ background: '#1A1515', color: '#fff', borderRadius: 12, padding: isMobile ? '26px 22px' : '34px 32px', minWidth: 0 }}>
+            <div style={{ ...big, fontSize: isMobile ? 62 : 84 }}><Counter to={1600} suffix="+" /></div>
+            <h3 style={{ fontSize: isMobile ? 18 : 20, fontWeight: 700, lineHeight: 1.25, margin: '16px 0 8px' }}>Launched a new summit in New York</h3>
+            <p style={{ fontSize: 14, lineHeight: 1.65, color: '#CFC4C4', margin: 0 }}>Wrote the go-to-market plan, pricing and revenue model for NEXTPredict, then helped fill the room: 1,600+ people from 1,000+ companies at the first edition, October 2026.</p>
+            <WinChips dark items={['5 sponsorships opened', '16 speakers sourced', '340+ registrations via my codes', 'AI agents panel moderator']} />
+          </motion.div>
+        </div>
+
+        <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : 'repeat(3, 1fr)', gap: 14, marginTop: 14 }}>
+          {small.map((w, i) => (
+            <motion.div key={w.title} {...rise(i + 2)} style={{ background: '#fff', border: `1px solid ${BORDER}`, borderRadius: 12, padding: isMobile ? '22px 22px' : '26px 24px', minWidth: 0 }}>
+              <div style={{ ...big, fontSize: 46, color: OX }}>{w.stat}</div>
+              <h3 style={{ fontSize: 16, fontWeight: 700, color: TEXT, lineHeight: 1.3, margin: '14px 0 6px' }}>{w.title}</h3>
+              <p style={{ fontSize: 13.5, color: MUTED, lineHeight: 1.6, margin: 0 }}>{w.text}</p>
+            </motion.div>
+          ))}
+        </div>
+
+        <div style={{ marginTop: 30, paddingTop: 22, borderTop: `1px solid ${BORDER}` }}>
+          <div style={{ fontSize: 13, fontWeight: 700, color: TEXT, marginBottom: 14 }}>And before NEXT.io</div>
+          <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr 1fr' : 'repeat(4, 1fr)', gap: isMobile ? '18px 16px' : 24 }}>
+            {EARLIER_WINS.map(w => (
+              <div key={w.value + w.label} style={{ minWidth: 0 }}>
+                <div style={{ fontSize: 24, fontWeight: 800, color: OX, letterSpacing: '-0.02em', lineHeight: 1 }}>{w.value}</div>
+                <div style={{ fontSize: 12.5, fontWeight: 600, color: TEXT, marginTop: 7, lineHeight: 1.35 }}>{w.label}</div>
+                <div style={{ fontSize: 11.5, color: SOFT, marginTop: 2 }}>{w.co}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /* ── Revenue growth bar ───────────────────────────────────── */
 function RevenueBar({ label, amount, pct, delay }) {
   const ref = useRef(null);
@@ -673,8 +814,15 @@ function RevenueBar({ label, amount, pct, delay }) {
   );
 }
 
+/* "Label: rest" bullets get a bold label so the page can be scanned */
+function renderBullet(b) {
+  const at = b.indexOf(': ');
+  if (at < 1 || at > 48) return b;
+  return <><strong style={{ fontWeight: 700, color: TEXT }}>{b.slice(0, at + 1)}</strong>{b.slice(at + 1)}</>;
+}
+
 /* ── Experience role card ─────────────────────────────────── */
-function Role({ company, title, dates, location, context, bullets, isLast = false, isMobile, defaultOpen = false, logo = null, hideCompanyName = false }) {
+function Role({ company, title, dates, location, context, bullets, isLast = false, isMobile, defaultOpen = false, logo = null, hideCompanyName = false, results = [] }) {
   const [open, setOpen] = useState(defaultOpen);
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-30px' });
@@ -702,6 +850,13 @@ function Role({ company, title, dates, location, context, bullets, isLast = fals
         {location && <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>{!isMobile && <span style={{ width: 3, height: 3, borderRadius: '50%', background: '#C8BFB5', display: 'inline-block', flexShrink: 0 }} />}<span style={{ fontSize: 12, color: MUTED }}>{location}</span></div>}
       </div>
       {context && <p style={{ fontSize: 13, color: MUTED, lineHeight: 1.65, fontStyle: 'italic', margin: 0, marginTop: isMobile ? 8 : 0 }}>{context}</p>}
+      {results.length > 0 && (
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 12 }}>
+          {results.map(r => (
+            <span key={r} style={{ fontSize: 11.5, fontWeight: 700, color: OX, background: '#fff', border: `1px solid ${BORDER}`, borderRadius: 6, padding: '4px 9px', lineHeight: 1.3 }}>{r}</span>
+          ))}
+        </div>
+      )}
       <div style={{ marginTop: 10, fontSize: 11.5, fontWeight: 600, color: open ? OX : SOFT, display: 'inline-flex', alignItems: 'center', gap: 4, transition: 'color 0.2s' }}>
         {open ? <ChevronUp size={13} /> : <ChevronDown size={13} />} {open ? 'Hide achievements' : 'See achievements'}
       </div>
@@ -711,7 +866,7 @@ function Role({ company, title, dates, location, context, bullets, isLast = fals
             <ul style={{ listStyle: 'none', padding: 0, marginTop: 14, display: 'flex', flexDirection: 'column', gap: 8 }}>
               {bullets.map((b, i) => (
                 <motion.li key={i} initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.06 }} style={{ display: 'flex', alignItems: 'flex-start', gap: 10, fontSize: 13.5, color: '#2A2020', lineHeight: 1.65 }}>
-                  <span style={{ width: 5, height: 5, minWidth: 5, borderRadius: '50%', background: OX, marginTop: '0.5em', flexShrink: 0 }} /><span>{b}</span>
+                  <span style={{ width: 5, height: 5, minWidth: 5, borderRadius: '50%', background: OX, marginTop: '0.5em', flexShrink: 0 }} /><span>{renderBullet(b)}</span>
                 </motion.li>
               ))}
             </ul>
@@ -751,27 +906,34 @@ export default function App() {
       <p style={{ fontSize: 12, color: SOFT, marginBottom: 24, paddingLeft: 30 }}>Click any role to reveal achievements</p>
 
       <div style={{ marginLeft: isMobile ? 0 : -20, width: isMobile ? '100%' : 'calc(100% + 20px)' }}>
-        <Role defaultOpen={true} isMobile={isMobile} company="NEXT.io" title="Commercial Director" dates="Oct 2025 – Present" location="Remote (UK)"
-          context="Promoted from Head of Media to establish and lead the company's first formal Commercial Department, reporting directly to the CEO. Direct reports include Sales Director, Marketing Director, Growth Marketing Manager, Community Manager, and CRM Specialist."
+        <Role defaultOpen={true} isMobile={isMobile} company="NEXT.io" title="Commercial Director" dates="Oct 2025 – Present" location="Singapore (remote)"
+          results={['€60K → €100K+ ACV', '€7M+ pipeline', '1,600+ at New York launch', '16 people, 3 teams']}
+          context="Promoted from Head of Media to establish and lead the company's first formal Commercial Department, reporting directly to the Managing Director. Direct reports have included the Sales Director, Marketing Director, Growth Marketing Manager, Community Manager, and CRM Specialist."
           bullets={[
-            'ACV & Margin Growth: Increased average contract value by 65%+ by overhauling pricing strategy and introducing tiered discount authorities. Delivered double-digit margin uplift.',
+            'ACV & Margin Growth: Took average contract value from €60K to €100K+ (65%+) by overhauling pricing strategy and introducing tiered discount authorities, with an estimated 18% blended margin uplift.',
             'Pipeline & Revenue Scale: Rebuilt CRM architecture to cleanly track and forecast a multi-vertical, €7M+ pipeline spanning Events, Media, and Community.',
-            'New Vertical Launch: Architected the full GTM for NEXTPredict, NEXT.io\'s institutional prediction-markets summit in New York (Oct 2026) — positioning, phased pricing ladder, two-layer revenue model, competitor benchmarking, and launch plan.',
-            'Autonomous AI Demand Engine: Designed and built a Claude-powered outreach engine that runs unattended every weekday — reconciling the mailbox against a living prospect ledger, scoring and selecting targets, researching personalised hooks from live sources, drafting voice-calibrated emails behind an automated linter, and shipping a daily sales brief with warm-reply handoff packets on a 24-hour SLA.',
-            'NEXT OS: Engineered a personal commercial operating system — scheduled AI routines pulling from HubSpot, Outlook, Fathom, Monday.com, and Bizzabo via MCP into an encrypted (AES-GCM) data layer, compiled twice daily into a deterministic editorial brief with a decision engine and calibration scorecard.',
+            'New Category Launch: Architected the full GTM for NEXTPredict, NEXT.io\'s institutional prediction-markets summit in New York: positioning, phased pricing ladder, two-layer revenue model, competitor benchmarking, and launch plan. The first edition in October 2026 brought in 1,600+ people from 1,000+ companies.',
+            'In the Trenches: Personally opened five NEXTPredict sponsorships, sourced 16 speakers and moderators, brought in 340+ registrations through my own codes, and moderated the panel on AI agents as market participants.',
+            '2027 Commercial Plan: Rebuilt the commercial offer across 11 revenue lines, with interactive rate-card sites for the 2027 portfolio, ROI calculators, and a live reservations board for the sales team.',
+            'Autonomous AI Demand Engine: Designed and built a Claude-powered outreach engine that runs unattended every weekday: reconciling the mailbox against a living prospect ledger, scoring and selecting targets, researching personalised hooks from live sources, drafting voice-calibrated emails behind an automated linter, and shipping a daily sales brief with warm-reply handoff packets on a 24-hour SLA. Its market map now covers 2,100+ companies and 1,000+ people.',
+            'NEXT OS: Engineered a personal commercial operating system: scheduled AI routines pulling from HubSpot, Outlook, Fathom, Monday.com, and Bizzabo via MCP into an encrypted (AES-GCM) data layer, compiled twice daily into a deterministic editorial brief with a decision engine and calibration scorecard.',
+            'AI-Run CRM Clean-Up: Built a HubSpot cleaning agent that made 40,000+ record updates in a day and moved 22,000+ past event registrations into a structured model, with every irreversible change held for human approval.',
+            'Leading Five Teams: Has led Media, Sales, Marketing, CRM and Relationships, stepping in wherever the business needed a leader. Currently 16 people across three teams. Led the search for the Head of CRM & RevOps.',
             'Marketing Restructure: Rebuilt marketing into a four-pillar model covering Brand, Events, Media, and Commercial. Recruited Director of Marketing and improved speed-to-lead.',
-            'Accountability & High Standards: Implemented the company\'s first formal OKR and KPI frameworks. Unafraid to make tough personnel decisions to benefit the business, including executing a formal PIP for an underperforming direct report.'
+            'Accountability & High Standards: Implemented the company\'s first formal OKR and KPI frameworks. Unafraid to make tough personnel decisions to benefit the business, with clear standards and a fair process.'
           ]}
         />
         <Role defaultOpen={true} isMobile={isMobile} company="NEXT.io" title="Head of Media" dates="May 2024 – Oct 2025" location="Remote"
+          results={['€5M+ annualised', '3× in 18 months', '€400K–€500K a month affiliate']}
           context="Recruited to build the Media division from scratch as a P&L-owned business unit. Took it from zero to the company's most profitable division in 18 months."
           bullets={[
             'P&L from Zero: Built and ran a new P&L from launch, taking the division 3x in 18 months to €5M+ annualised revenue and the company\'s most profitable business unit.',
-            'High-Margin Affiliate Engine: Drove the majority of revenue through an SEO-driven affiliate channel leveraging domain authority and premium backlinks.',
-            'Enterprise Product Launch: Spun up the Research & Insights division as a new high-margin revenue line, generating six-figure year-one revenue and adding a recurring layer to the business.',
+            'High-Margin Affiliate Engine: Scaled an SEO-driven affiliate channel to €400K–€500K in monthly revenue, the majority of the division, leveraging domain authority and premium backlinks.',
+            'Enterprise Product Launch: Spun up the Research & Insights division as a new high-margin revenue line, generating six-figure year-one revenue, closing enterprise deals at €80K–€100K+, and adding a recurring layer to the business.',
           ]}
         />
         <Role isMobile={isMobile} company="CloserStill Media" title="Global Marketing Manager / Editor of Techerati" dates="Aug 2022 – May 2024" location="London & Singapore"
+          results={['+120% web traffic', '+135% LinkedIn followers']}
           context="Managed a team of 6, leading content marketing and demand generation for the Tech Portfolio. Strategic bridge between European and APAC markets."
           bullets={[
             'Delivered culturally adapted GTM strategies bridging EMEA and APAC audiences across AI, SaaS, and Cybersecurity verticals.',
@@ -779,6 +941,7 @@ export default function App() {
           ]}
         />
         <Role isMobile={isMobile} company="Microgaming" title="Head of Brand & Content (APAC)" dates="Mar 2021 – Aug 2022" location="Singapore"
+          results={['+35% regional conversion', '$2.5M P&L', 'Team of 8']}
           context="Managed a $2.5M APAC P&L and a cross-functional team of 8, driving end-to-end brand strategy and creative direction across the Asian market."
           bullets={[
             'Directed digital transformation projects across six companies, delivering measurable visibility gains and a 35% uplift in regional conversion rates across APAC.',
@@ -786,6 +949,7 @@ export default function App() {
           ]}
         />
         <Role isMobile={isMobile} company="W.Media" title="Head of Production & Editorial (APAC)" dates="Feb 2019 – Mar 2021" location="Singapore"
+          results={['300%+ web traffic', '$1.5M P&L', 'Team of 8']}
           context="Reported directly to the CEO. Managed a $1.5M APAC P&L, hiring 4 key regional staff to build a high-performing team of 8."
           bullets={[
             'Spearheaded the pivot to digital-first models during the pandemic, delivering 300%+ growth in web traffic through regional virtual summits.',
@@ -839,8 +1003,8 @@ export default function App() {
         <div style={{ fontSize: 13.5, color: '#3A3030', lineHeight: 1.75 }}>
           <p style={{ marginBottom: 12 }}>Commercial leader with 8+ years building revenue infrastructure and GTM systems across APAC, EMEA, and LATAM.</p>
           <p style={{ marginBottom: 12 }}>Known for building first formal commercial departments from scratch, launching new revenue verticals, scaling ACV through pricing discipline, and replacing developer bottlenecks with operator-built systems — from HubSpot, Airtable, and Make.com through to autonomous AI agents on Claude Code and MCP that run the demand engine unattended.</p>
-          <p style={{ marginBottom: 12 }}>Currently Commercial Director at NEXT.io, reporting to the CEO. Promoted from Head of Media after 18 months building the Media division to €5M+ annualised revenue. Now responsible for the full commercial P&L: pricing, pipeline, sales, and marketing across multiple verticals.</p>
-          <p>Senior APAC operating experience across two Singapore-based roles, managing regional P&Ls of $1.5M to $2.5M. Now planning a permanent return to Singapore for a senior commercial leadership role.</p>
+          <p style={{ marginBottom: 12 }}>Currently Commercial Director at NEXT.io, reporting to the Managing Director. Promoted from Head of Media after 18 months building the Media division to €5M+ annualised revenue. Now responsible for the full commercial P&L: pricing, pipeline, sales, and marketing across multiple verticals, after launching a new category summit in New York.</p>
+          <p>Senior APAC operating experience across two Singapore-based roles, managing regional P&Ls of $1.5M to $2.5M. Now living in Singapore, leading commercial teams across Europe and the Americas from here.</p>
         </div>
       </SideSection>
 
@@ -854,8 +1018,8 @@ export default function App() {
       <SideSection title="ACV Growth">
         <div style={{ display: 'flex', borderRadius: 8, overflow: 'hidden', border: `1px solid ${BORDER}` }}>
           {[
-            { label: 'Before', value: 'Baseline', note: 'informal pricing' },
-            { label: 'After',  value: '+65%', note: 'governance added', hl: true },
+            { label: 'Before', value: '€60K', note: 'informal pricing' },
+            { label: 'After',  value: '€100K+', note: '65%+ with governance', hl: true },
           ].map(({ label, value, note, hl }) => (
             <div key={label} style={{ flex: 1, padding: '16px 14px', background: hl ? OX : '#FDF9F6', textAlign: 'center', borderRight: hl ? 'none' : `1px solid ${BORDER}` }}>
               <div style={{ fontSize: 10, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: hl ? 'rgba(255,255,255,0.65)' : SOFT, marginBottom: 4 }}>{label}</div>
@@ -869,7 +1033,7 @@ export default function App() {
       <SideSection title="Technical Stack">
         {[
           { label: 'CRM & Rev Ops', tags: ['HubSpot (Adv)', 'Salesforce', 'Pipeline Architecture', 'Forecasting'] },
-          { label: 'Agentic AI Engineering', tags: ['Claude Code', 'MCP Integrations', 'Agent Orchestration', 'GitHub Actions', 'Node.js'] },
+          { label: 'Agentic AI Engineering', tags: ['Claude Code', 'MCP Integrations', 'Multi-Agent Design', 'Agent Orchestration', 'Evals', 'GitHub Actions', 'Node.js', 'React'] },
           { label: 'No-Code & Auto', tags: ['Make.com', 'Softr', 'Airtable', 'Monday.com'] },
           { label: 'AI & Intelligence', tags: ['Claude', 'Gemini', 'ChatGPT', 'Prompt Engineering'] },
         ].map(s => (
@@ -926,7 +1090,7 @@ export default function App() {
       </p>
       <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 8 }}>
         <li style={{ fontSize: 12, color: '#3A3030', display: 'flex', gap: 8, alignItems: 'flex-start' }}><span style={{ color: '#2E7D32', fontWeight: 'bold' }}>✓</span> <span><strong>COMPASS C2 Eligible</strong><br/><span style={{ color: SOFT, fontSize: 11 }}>Top 100 University Degree</span></span></li>
-        <li style={{ fontSize: 12, color: '#3A3030', display: 'flex', gap: 8, alignItems: 'flex-start' }}><span style={{ color: '#2E7D32', fontWeight: 'bold' }}>✓</span> <span><strong>Former EP Holder</strong><br/><span style={{ color: SOFT, fontSize: 11 }}>Zero local orientation delay</span></span></li>
+        <li style={{ fontSize: 12, color: '#3A3030', display: 'flex', gap: 8, alignItems: 'flex-start' }}><span style={{ color: '#2E7D32', fontWeight: 'bold' }}>✓</span> <span><strong>Living in Singapore</strong><br/><span style={{ color: SOFT, fontSize: 11 }}>Already here, no relocation needed</span></span></li>
         <li style={{ fontSize: 12, color: '#3A3030', display: 'flex', gap: 8, alignItems: 'flex-start' }}><span style={{ color: '#2E7D32', fontWeight: 'bold' }}>✓</span> <span><strong>APAC Market Fluency</strong><br/><span style={{ color: SOFT, fontSize: 11 }}>Managed $2.5M+ SG P&Ls</span></span></li>
       </ul>
     </div>
@@ -962,7 +1126,7 @@ export default function App() {
               
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: isMobile ? 'center' : 'flex-start', gap: 8, flexWrap: 'wrap', marginBottom: 14 }}>
                 <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: 'rgba(122, 37, 53, 0.08)', color: OX, padding: '4px 10px', borderRadius: 20, fontSize: 11, fontWeight: 700, letterSpacing: '0.05em', textTransform: 'uppercase' }}>
-                  <MapPin size={12} /> Relocating to Singapore
+                  <MapPin size={12} /> Based in Singapore
                 </div>
                 <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: '#E8F5E9', color: '#2E7D32', padding: '4px 10px', borderRadius: 20, fontSize: 11, fontWeight: 700, letterSpacing: '0.05em', textTransform: 'uppercase' }}>
                   <ShieldCheck size={12} /> MOM COMPASS Eligible
@@ -1005,10 +1169,13 @@ export default function App() {
           <div style={{ flex: 1, padding: isMobile ? '24px 16px' : '32px 24px', textAlign: 'center', minWidth: 0, zIndex: 1 }}>
             <div style={{ fontSize: isMobile ? 24 : 26, fontWeight: 800, color: OX, lineHeight: 1 }}>APAC</div>
             <div style={{ fontSize: 11, color: MUTED, marginTop: 8, fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.05em' }}>Regional Base</div>
-            <div style={{ fontSize: 10, color: SOFT, marginTop: 4 }}>EP Holder (2020)</div>
+            <div style={{ fontSize: 10, color: SOFT, marginTop: 4 }}>Living in Singapore</div>
           </div>
         </div>
       </motion.div>
+
+      {/* ── SIGNATURE WINS ── */}
+      <SignatureWins isMobile={isMobile} />
 
       {/* ── CAREER TRAJECTORY CHART ── */}
       <CareerChart />

@@ -14,7 +14,7 @@ export default function PrintableCV() {
             <div className="name">Stuart Crowley</div>
             <div className="title-line">Commercial Director &nbsp;·&nbsp; B2B SaaS, Tech &amp; Media &nbsp;·&nbsp; APAC GTM &amp; Revenue Scaling</div>
             <div className="contact-grid">
-              <span className="pill location">Relocating to SG &nbsp;·&nbsp; Previous EP Holder (2020) &nbsp;·&nbsp; COMPASS Eligible</span>
+              <span className="pill location">Based in Singapore &nbsp;·&nbsp; COMPASS Eligible</span>
               <span className="pill">+44 7818 070529</span>
               <span className="pill">scrowley194@gmail.com</span>
               <span className="pill">linkedin.com/in/stuart-crowley-b2b561104</span>
@@ -37,16 +37,36 @@ export default function PrintableCV() {
             and aligning sales–marketing–CRM operations for aggressive growth.
           </p>
           <p>
-            Currently Commercial Director at NEXT.io, reporting to the CEO. Built the company's first formal
-            commercial and media departments from the ground up. Track record of driving Average Contract Value
-            (ACV) from €60K to €100K+ and scaling high-margin digital/affiliate revenue streams to{' '}
-            <strong>€500K+ monthly recurring revenue</strong> while operating as a hands-on technical architect
-            for CRM and no-code workflows.
+            Currently Commercial Director at NEXT.io, reporting to the Managing Director. Built the company's first
+            formal commercial and media departments from the ground up. Track record of driving Average Contract
+            Value (ACV) from €60K to €100K+, scaling high-margin affiliate revenue to{' '}
+            <strong>€400K–€500K a month</strong>, and launching a new category summit in New York, while personally
+            building the AI systems the commercial operation runs on.
           </p>
           <p>
             Lived and worked in Singapore from 2019 to 2022 across two senior APAC roles, managing
-            multi-million-dollar regional P&amp;Ls and local teams. Actively planning a permanent return to Singapore.
+            multi-million-dollar regional P&amp;Ls and local teams. Now living in Singapore again.
           </p>
+        </div>
+
+        {/* ── Signature Wins ── */}
+        <div className="section">
+          <div className="section-title">Signature Wins</div>
+          <div className="wins">
+            {[
+              ['€5M+', 'Built NEXT.io\'s most profitable division, growing Media 3× in 18 months'],
+              ['1,600+', 'People from 1,000+ companies at the first NEXTPredict summit in New York'],
+              ['65%+', 'Growth in average contract value, from €60K to €100K+, with better margins'],
+              ['10+', 'AI systems designed, shipped and run hands-on, including nine AI agents'],
+              ['40,000+', 'CRM record updates made in a day by a cleaning agent I built'],
+              ['5', 'Teams led at NEXT.io: Media, Sales, Marketing, CRM and Relationships'],
+            ].map(([n, t]) => (
+              <div className="win" key={n}>
+                <div className="win-number">{n}</div>
+                <div className="win-text">{t}</div>
+              </div>
+            ))}
+          </div>
         </div>
 
         {/* ── Core Competencies ── */}
@@ -84,15 +104,16 @@ export default function PrintableCV() {
         <div className="section">
           <div className="section-title">Professional Experience</div>
 
-          <div className="role">
+          <div className="role role-splits">
             <div className="role-header">
               <span className="role-company">NEXT.io</span>
-              <span className="role-meta">Oct 2025 – Present &nbsp;·&nbsp; Remote (UK)</span>
+              <span className="role-meta">Oct 2025 – Present &nbsp;·&nbsp; Singapore (remote)</span>
             </div>
             <div className="role-position">Commercial Director</div>
             <div className="role-context">
               Promoted to establish and lead the company's first formal Commercial Department, reporting directly
-              to the CEO. Direct reports include Sales Director, Marketing Director, and CRM Specialist.
+              to the Managing Director. Has led five teams (Media, Sales, Marketing, CRM and Relationships),
+              currently 16 people across three. Direct reports have included the Sales Director and Marketing Director.
               Accountable for P&amp;L, pipeline architecture, pricing strategy, and multi-vertical product expansion.
             </div>
             <ul className="role-achievements">
@@ -113,22 +134,31 @@ export default function PrintableCV() {
                 cost-per-MQL.
               </li>
               <li>
-                <strong>New Vertical Launch:</strong> Architected the full GTM for NEXTPredict, NEXT.io's
-                institutional prediction-markets summit in New York (Oct 2026) — positioning, phased pricing
-                ladder, two-layer revenue forecasting model, and competitor benchmarking.
+                <strong>New Category Launch:</strong> Architected the full GTM for NEXTPredict, NEXT.io's
+                institutional prediction-markets summit in New York: positioning, phased pricing ladder and
+                two-layer revenue model. The first edition (Oct 2026) brought in{' '}
+                <strong>1,600+ people from 1,000+ companies</strong>. Personally opened five sponsorships, sourced
+                16 speakers and moderators, and brought in 340+ registrations.
               </li>
               <li>
                 <strong>Autonomous AI Demand Engine:</strong> Designed and built a Claude-powered outreach engine
-                that runs unattended every weekday — reconciling the mailbox against a living prospect ledger,
-                scoring and selecting targets, researching personalised hooks from live sources, drafting
-                voice-calibrated emails behind an automated linter, and shipping a daily sales brief with
-                warm-reply handoff packets on a 24-hour SLA.
+                that runs unattended every weekday: reconciling the mailbox, scoring targets, researching
+                personalised hooks, drafting voice-calibrated emails behind an automated linter, and shipping a
+                daily sales brief. Its market map covers 2,100+ companies.
               </li>
               <li>
-                <strong>NEXT OS:</strong> Engineered a personal commercial operating system — scheduled AI
+                <strong>NEXT OS:</strong> Engineered a personal commercial operating system: scheduled AI
                 routines pulling from HubSpot, Outlook, Fathom, Monday.com, and Bizzabo via MCP into an
-                encrypted (AES-GCM) data layer, compiled twice daily into a deterministic editorial brief with
-                a decision engine and calibration scorecard.
+                encrypted data layer, compiled twice daily into one brief with a decision engine.
+              </li>
+              <li>
+                <strong>AI Agent Team &amp; CRM Clean-Up:</strong> Built nine specialised agents for deals, market
+                intelligence, demand and sales enablement, with evals and a human send gate, plus a HubSpot
+                cleaning agent that made <strong>40,000+ record updates in a day</strong>.
+              </li>
+              <li>
+                <strong>2027 Commercial Plan:</strong> Rebuilt the commercial offer across 11 revenue lines, with
+                interactive rate-card sites and a live reservations board for the sales team.
               </li>
             </ul>
           </div>
@@ -156,8 +186,8 @@ export default function PrintableCV() {
               </li>
               <li>
                 <strong>Revenue Scale:</strong> Took the division{' '}
-                <strong>3× in 18 months to €5M+ annualised revenue</strong> — the company's most profitable
-                business unit — across affiliate, podcast, video, and display advertising.
+                <strong>3× in 18 months to €5M+ annualised revenue</strong>, the company's most profitable
+                business unit, across affiliate, podcast, video, and display advertising.
               </li>
             </ul>
           </div>
@@ -275,7 +305,7 @@ export default function PrintableCV() {
             </div>
             <div className="skill-category">
               <span className="skill-category-label">Agentic AI Engineering:</span>
-              <span className="skill-items">Claude Code, MCP integrations, agent orchestration, GitHub Actions, Node.js scripting</span>
+              <span className="skill-items">Claude Code, MCP integrations, multi-agent design, evals, GitHub Actions, Node.js, React</span>
             </div>
             <div className="skill-category">
               <span className="skill-category-label">No-Code &amp; Automation:</span>
@@ -302,7 +332,7 @@ export default function PrintableCV() {
           <ul className="additional-list">
             <li>
               <span className="label">Singapore Integration: </span>
-              Previously held an Employment Pass (2020) and fully eligible under the MOM COMPASS framework.
+              Living in Singapore, with two earlier Singapore-based roles, and eligible under the MOM COMPASS framework.
               Built a deep professional network across APAC's tech, SaaS, and digital media ecosystems.
             </li>
             <li>
@@ -313,10 +343,9 @@ export default function PrintableCV() {
             </li>
             <li>
               <span className="label">Production AI Systems: </span>
-              Personally designed, built, and operates three production agentic systems at NEXT.io: an
-              autonomous demand engine that works the NEXTPredict prospect list daily with a human only at the
-              send button; NEXT OS, an encrypted personal commercial operating system compiled twice daily from
-              scheduled AI routines; and a market-intelligence and content engine with a conversion-learning loop.
+              Personally designed, built, and runs 10+ AI systems and tools at NEXT.io with Claude Code: 1,300+
+              shipped updates and 10,000+ automated runs to date (GitHub, December 2026). They cover outreach,
+              daily decision briefs, CRM cleaning, market intelligence, event launch tracking, and content.
             </li>
           </ul>
         </div>
@@ -338,10 +367,10 @@ export default function PrintableCV() {
             Interactive Digital CV
           </span>
           <a
-            href="https://stuart-crowley-cv-962156774205.us-west1.run.app/"
+            href="https://stuatnext.github.io/stuart-crowley-cv/"
             style={{ color: '#7A2535', textDecoration: 'none' }}
           >
-            https://stuart-crowley-cv-962156774205.us-west1.run.app/
+            https://stuatnext.github.io/stuart-crowley-cv/
           </a>
         </div>
 
