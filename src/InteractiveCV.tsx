@@ -758,7 +758,7 @@ function SignatureWins({ isMobile }) {
           <motion.div {...rise(0)} style={{ background: OX, color: '#fff', borderRadius: 12, padding: isMobile ? '26px 22px' : '34px 32px', minWidth: 0 }}>
             <div style={{ ...big, fontSize: isMobile ? 62 : 84 }}><Counter to={5} prefix="€" suffix="M+" /></div>
             <h3 style={{ fontSize: isMobile ? 18 : 20, fontWeight: 700, lineHeight: 1.25, margin: '16px 0 8px' }}>Built NEXT.io's most profitable division</h3>
-            <p style={{ fontSize: 14, lineHeight: 1.65, color: 'rgba(255,255,255,0.86)', margin: 0 }}>Tripled Media to €5M+ annualised revenue in 18 months, led by an SEO affiliate channel worth €400K to €500K a month and a new research line selling to enterprise. That earned the promotion to Commercial Director.</p>
+            <p style={{ fontSize: 14, lineHeight: 1.65, color: 'rgba(255,255,255,0.86)', margin: 0 }}>Built a brand new team and tripled Media to €5M+ annualised revenue in 18 months, led by an SEO affiliate channel worth €400K to €500K a month and a new research line selling to enterprise. That earned the promotion to Commercial Director.</p>
             <WinChips dark items={['3× in 18 months', '€400K–€500K a month from affiliate', '€80K–€100K+ research deals']} />
           </motion.div>
 
@@ -925,9 +925,9 @@ export default function App() {
         />
         <Role defaultOpen={true} isMobile={isMobile} company="NEXT.io" title="Head of Media" dates="May 2024 – Oct 2025" location="Remote"
           results={['€5M+ annualised', '3× in 18 months', '€400K–€500K a month affiliate']}
-          context="Recruited to build the Media division from scratch as a P&L-owned business unit. Took it from zero to the company's most profitable division in 18 months."
+          context="Recruited to lead a brand new Media team, created for the role and run as a P&L-owned business unit. Made it the company's most profitable division in 18 months."
           bullets={[
-            'P&L from Zero: Built and ran a new P&L from launch, taking the division 3x in 18 months to €5M+ annualised revenue and the company\'s most profitable business unit.',
+            'Brand New Team, 3× Revenue: Built the team and ran the P&L, growing the division 3× in 18 months to €5M+ annualised revenue and making it the company\'s most profitable business unit.',
             'High-Margin Affiliate Engine: Scaled an SEO-driven affiliate channel to €400K–€500K in monthly revenue, the majority of the division, leveraging domain authority and premium backlinks.',
             'Enterprise Product Launch: Spun up the Research & Insights division as a new high-margin revenue line, generating six-figure year-one revenue, closing enterprise deals at €80K–€100K+, and adding a recurring layer to the business.',
           ]}
@@ -1009,10 +1009,10 @@ export default function App() {
       </SideSection>
 
       <SideSection title="Media Division Growth">
-        <RevenueBar label="Launch baseline" amount="€0" pct={5} delay={0.1} />
+        <RevenueBar label="When I joined"   amount="1×" pct={33} delay={0.1} />
         <RevenueBar label="Month 9"         amount="€2.5M ARR" pct={50} delay={0.25} />
-        <RevenueBar label="Month 18"        amount="€5M+ ARR" pct={100} delay={0.4} />
-        <p style={{ fontSize: 11, color: SOFT, marginTop: 6, fontStyle: 'italic' }}>Scaled from scratch to €5M+ annualised in 18 months</p>
+        <RevenueBar label="Month 18"        amount="3× · €5M+ ARR" pct={100} delay={0.4} />
+        <p style={{ fontSize: 11, color: SOFT, marginTop: 6, fontStyle: 'italic' }}>Brand new team, 3× to €5M+ annualised in 18 months</p>
       </SideSection>
 
       <SideSection title="ACV Growth">

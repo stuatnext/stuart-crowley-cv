@@ -75,7 +75,7 @@ export default function PrintableCV() {
           <div className="competencies">
             <div className="competency">
               <span className="competency-label">Commercial Strategy: </span>
-              GTM architecture, SaaS &amp; media pricing governance, ACV/NRR optimisation, P&amp;Q modelling
+              GTM architecture, SaaS &amp; media pricing governance, ACV optimisation, P&amp;Q modelling
             </div>
             <div className="competency">
               <span className="competency-label">Sales &amp; Pipeline Ops: </span>
@@ -170,7 +170,7 @@ export default function PrintableCV() {
             </div>
             <div className="role-position">Head of Media</div>
             <div className="role-context">
-              Recruited to build the Media division entirely from scratch. Transformed it into the company's
+              Recruited to lead a brand new Media team, created for the role. Transformed the division into the company's
               most profitable business unit within 18 months.
             </div>
             <ul className="role-achievements">
@@ -181,8 +181,8 @@ export default function PrintableCV() {
               </li>
               <li>
                 <strong>Recurring Revenue Products:</strong> Launched the Research &amp; Insights division,
-                securing enterprise deals at €80K–€100K+ and contributing to a{' '}
-                <strong>80% Net Retention Rate (NRR)</strong> company-wide.
+                securing enterprise deals at <strong>€80K–€100K+</strong> and supporting client retention across the
+                company.
               </li>
               <li>
                 <strong>Revenue Scale:</strong> Took the division{' '}
