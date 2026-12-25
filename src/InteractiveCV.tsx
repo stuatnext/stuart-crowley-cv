@@ -7,25 +7,25 @@ const LOCATIONS = [
     name: 'United Kingdom',
     coords: [-1.5, 52.5],
     period: '2018 · 2022–24',
-    roles: ['ComplyAdvantage – EMEA social strategy', 'CloserStill Media – Global Tech Portfolio'],
+    roles: ['CloserStill Media – audience more than doubled', 'ComplyAdvantage – global social strategy'],
   },
   {
     name: 'Malta',
     coords: [14.5, 35.9],
-    period: 'Sector coverage',
-    roles: ['iGaming & B2B media hub', 'Key client & event market'],
+    period: '2024 to now',
+    roles: ['NEXT.io – leading teams based here', 'iGaming & B2B media hub', 'Key client & event market'],
   },
   {
     name: 'United States',
     coords: [-74.0, 40.7],
     period: '2025–26',
-    roles: ['NEXTPredict – launched in New York, October 2026', '2,200+ registered, 1,600+ on site at the first edition'],
+    roles: ['NEXTPredict – launched in New York, October 2026', '2,500+ registrations, 1,600+ on site at the first edition'],
   },
   {
     name: 'Singapore',
     coords: [103.8, 1.35],
     period: 'Home base · 2019–22 and now',
-    roles: ['Living here now', 'NEXT.io – Commercial Director', 'Strait Up Growth – Founder', 'W.Media – APAC P&L $1.5M', 'Microgaming – APAC P&L $2.5M', 'CloserStill – APAC bridge'],
+    roles: ['Living here now', 'NEXT.io – Commercial Director', 'Strait Up Growth – Founder', 'W.Media – $1.5M P&L, 300%+ traffic growth', 'Microgaming – $2.5M P&L, +35% conversion', 'CloserStill – APAC bridge'],
   },
   {
     name: 'Taiwan',
@@ -59,7 +59,7 @@ const PLAYBOOK_DATA = [
     title: 'Revenue Operations',
     icon: <Command size={16} />,
     headline: 'HubSpot Architecture & Forecasting',
-    description: 'I rebuild CRM intelligence from the ground up. I map complex B2B sales processes into clean, trackable HubSpot pipelines to ensure reporting rigour, accurate forecasting, and high coverage ratios.',
+    description: 'I turn messy CRMs into a weapon. I map complex B2B sales into clean HubSpot pipelines that leadership can trust, with sharp forecasting, strong coverage and no hiding places. At NEXT.io that meant a €7M+ pipeline and 40,000+ record fixes in a single day.',
     tags: ['Pipeline Visibility', 'Forecasting', 'HubSpot Admin']
   },
   {
@@ -67,7 +67,7 @@ const PLAYBOOK_DATA = [
     title: 'Pricing Governance',
     icon: <Briefcase size={16} />,
     headline: 'ACV Scaling & Margin Protection',
-    description: 'Transitioning teams from informal, gut-feel pricing to structured, tiered discount authorities. This operational discipline routinely drives double-digit margin uplifts and grew ACV by 65%+ at NEXT.io.',
+    description: 'I end gut-feel pricing. Structured rate cards and tiered discount authorities protect the margin and give sellers the confidence to hold their price. At NEXT.io it took average contracts from €60K to six figures, with an estimated 18% margin uplift.',
     tags: ['Margin Uplift', 'Discount Authorities', 'ACV Growth']
   },
   {
@@ -75,7 +75,7 @@ const PLAYBOOK_DATA = [
     title: 'Systems & AI',
     icon: <Globe size={16} />,
     headline: 'Agentic Engineering, Operator-Led',
-    description: 'I went past no-code stacks (Make.com, Airtable, Softr) into fully agentic systems: autonomous AI engines built on Claude Code and MCP that reconcile mailboxes, research and score prospects, draft voice-calibrated outreach, and compile encrypted daily intelligence briefs — with a human always at the send button.',
+    description: 'While most leaders are still running AI pilots, I run AI in production. Autonomous engines built on Claude Code and MCP reconcile mailboxes, research and score prospects, draft outreach in the right voice and compile encrypted daily briefs, with a human always at the send button. 10+ systems, 10,000+ automated runs.',
     tags: ['Claude Code & MCP', 'Autonomous Workflows', 'Human-in-the-Loop']
   },
   {
@@ -83,7 +83,7 @@ const PLAYBOOK_DATA = [
     title: 'GTM Expansion',
     icon: <MapPin size={16} />,
     headline: 'New Verticals & Cross-Border Scale',
-    description: 'Architecting end-to-end go-to-market strategies for new products and regions. Extensive experience bridging EMEA and APAC markets with culturally nuanced, high-converting commercial campaigns.',
+    description: 'I take new ideas to market and make them sell. In New York I took a brand new summit to 2,500+ registrations in its first edition. Across APAC and EMEA I have built teams, run regional P&Ls and launched campaigns that land in every culture they reach.',
     tags: ['APAC & EMEA', 'Vertical Launches', 'Demand Gen']
   }
 ];
@@ -104,7 +104,7 @@ const SYSTEMS_DATA = [
   {
     name: 'Intelligence & Content Engine',
     tagline: 'Market intel to pipeline and audience, daily',
-    description: 'A lossless intelligence pipeline ingests the category\'s daily signal — news, social, regulatory filings — into canonical registries of every company, person, and theme seen; it routes net-new names to outreach, drafts voice-calibrated LinkedIn content, and learns which formats convert from logged post performance.',
+    description: 'A lossless intelligence pipeline turns the category\'s daily signal (news, social, regulatory filings) into a living map of 2,100+ companies and 1,000+ people. It routes net-new names to outreach, drafts voice-calibrated LinkedIn content, and learns which formats convert from logged post performance.',
     stack: 'Intel ingestion · Registry accumulation · Conversion-learning loop',
   },
 ];
@@ -330,7 +330,7 @@ function WorldMap() {
               <div style={{ width: 20, height: 2, background: OX }} />
               <h3 style={{ fontSize: 9.5, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.2em', color: OX }}>Geographic Footprint</h3>
             </div>
-            <p style={{ fontSize: 13, color: MUTED, paddingLeft: 30, margin: 0 }}>Hover a pin to explore — UK · Malta · USA · Singapore · Taiwan · Germany · France · Spain</p>
+            <p style={{ fontSize: 13, color: MUTED, paddingLeft: 30, margin: 0 }}>Eight markets, three continents: UK · Malta · USA · Singapore · Taiwan · Germany · France · Spain</p>
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: isMobile ? 'flex-start' : 'flex-end' }}>
             {LOCATIONS.map((loc, i) => (
@@ -566,7 +566,7 @@ function SystemsShowcase({ isMobile }) {
         <div style={{ width: 20, height: 2, background: OX }} />
         <h3 style={{ fontSize: 9.5, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.2em', color: OX }}>Systems Built at NEXT.io</h3>
       </div>
-      <p style={{ fontSize: 12, color: SOFT, marginBottom: 20, paddingLeft: 30 }}>Production AI systems designed, built, and operated hands-on — not commissioned</p>
+      <p style={{ fontSize: 12, color: SOFT, marginBottom: 20, paddingLeft: 30 }}>Production AI that I design, build and run myself</p>
       <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr 1fr' : 'repeat(4, 1fr)', background: '#1A1515', borderRadius: 10, padding: isMobile ? '8px 4px' : '10px 6px', marginBottom: 12 }}>
         {AI_STATS.map(st => (
           <div key={st.label} style={{ padding: isMobile ? '14px 14px' : '16px 16px', minWidth: 0 }}>
@@ -631,11 +631,11 @@ function Counter({ to, prefix = '', suffix = '', decimals = 0 }) {
 
 /* ── Career trajectory showstopper ───────────────────────── */
 const MILESTONES = [
-  { x: 55,  y: 155, year: '2018', co: 'ComplyAdvantage', loc: 'London',      metric: 'Entered B2B SaaS' },
-  { x: 195, y: 128, year: '2019', co: 'W.Media',         loc: 'Singapore',   metric: '$1.5M P&L' },
-  { x: 365, y: 90,  year: '2021', co: 'Microgaming',     loc: 'Singapore',   metric: '$2.5M P&L · Team of 8' },
-  { x: 505, y: 72,  year: '2022', co: 'CloserStill',     loc: 'London & SG', metric: 'Global Tech Portfolio' },
-  { x: 660, y: 38,  year: '2024', co: 'NEXT.io',         loc: 'Head of Media', metric: '€5M+ division' },
+  { x: 55,  y: 155, year: '2018', co: 'ComplyAdvantage', loc: 'London',      metric: 'Global social strategy' },
+  { x: 195, y: 128, year: '2019', co: 'W.Media',         loc: 'Singapore',   metric: '300%+ traffic growth' },
+  { x: 365, y: 90,  year: '2021', co: 'Microgaming',     loc: 'Singapore',   metric: '+35% conversion' },
+  { x: 505, y: 72,  year: '2022', co: 'CloserStill',     loc: 'London & SG', metric: 'Audience doubled' },
+  { x: 660, y: 38,  year: '2024', co: 'NEXT.io',         loc: 'Head of Media', metric: '3× to €5M+' },
   { x: 825, y: 12,  year: '2026', co: 'NEXT.io / Strait Up', loc: 'Comm. Director', metric: '€7M+ pipeline · NY launch', current: true },
 ];
 
@@ -739,9 +739,9 @@ function SignatureWins({ isMobile }) {
     transition: { duration: 0.5, delay: i * 0.08, ease: [0.16, 1, 0.3, 1] },
   });
   const small = [
-    { stat: <Counter to={65} suffix="%+" />, title: 'Bigger deals, better margins', text: 'Took average contract value from €60K to €100K+ and replaced gut-feel discounts with clear authority levels. Estimated 18% margin uplift.' },
-    { stat: <Counter to={10} suffix="+" />, title: 'AI systems I built myself', text: 'Outreach, CRM cleaning, market intelligence, a launch war room and a team of nine AI agents. Designed, shipped and run hands-on.' },
-    { stat: <Counter to={5} />, title: 'Teams led at NEXT.io', text: 'Media, Sales, Marketing, CRM and Relationships. Today that is 16 people across three teams, with the first formal OKRs and KPIs the company has had.' },
+    { stat: <Counter to={65} suffix="%+" />, title: 'Bigger deals, better margins', text: 'Took the average contract from €60K to six figures by ending gut-feel discounting and pricing with discipline. Estimated 18% margin uplift on top.' },
+    { stat: <Counter to={10} suffix="+" />, title: 'AI systems I built myself', text: 'Most commercial directors talk about AI. I ship it: an autonomous outreach engine, a CRM cleaner, a launch war room and a team of nine AI agents.' },
+    { stat: <Counter to={5} />, title: 'Teams led at NEXT.io', text: 'The person the company turns to when a team needs a leader: Media, Sales, Marketing, CRM and Relationships. Brought in its first formal OKRs and KPIs too.' },
   ];
 
   return (
@@ -751,21 +751,21 @@ function SignatureWins({ isMobile }) {
           Signature <span style={{ color: OX }}>wins</span>
         </h2>
         <p style={{ fontSize: isMobile ? 14.5 : 15.5, color: MUTED, lineHeight: 1.6, margin: '12px 0 28px', maxWidth: 620 }}>
-          Commercial leader, launch operator and hands-on AI builder, in one person.
+          I build divisions, launch events and ship the AI that powers them.
         </p>
 
         <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : '1fr 1fr', gap: 14 }}>
           <motion.div {...rise(0)} style={{ background: OX, color: '#fff', borderRadius: 12, padding: isMobile ? '26px 22px' : '34px 32px', minWidth: 0 }}>
             <div style={{ ...big, fontSize: isMobile ? 62 : 84 }}><Counter to={5} prefix="€" suffix="M+" /></div>
             <h3 style={{ fontSize: isMobile ? 18 : 20, fontWeight: 700, lineHeight: 1.25, margin: '16px 0 8px' }}>Built NEXT.io's most profitable division</h3>
-            <p style={{ fontSize: 14, lineHeight: 1.65, color: 'rgba(255,255,255,0.86)', margin: 0 }}>Built a brand new team and tripled Media to €5M+ annualised revenue in 18 months, led by an SEO affiliate channel worth €400K to €500K a month and a new research line selling to enterprise. That earned the promotion to Commercial Director.</p>
+            <p style={{ fontSize: 14, lineHeight: 1.65, color: 'rgba(255,255,255,0.86)', margin: 0 }}>Built a brand new team, tripled Media to €5M+ annualised revenue in 18 months and turned it into the company's profit engine. An SEO affiliate channel bringing in up to €500K a month led the way. The result: promoted to Commercial Director.</p>
             <WinChips dark items={['3× in 18 months', '€400K–€500K a month from affiliate', '€80K–€100K+ research deals']} />
           </motion.div>
 
           <motion.div {...rise(1)} style={{ background: '#1A1515', color: '#fff', borderRadius: 12, padding: isMobile ? '26px 22px' : '34px 32px', minWidth: 0 }}>
-            <div style={{ ...big, fontSize: isMobile ? 62 : 84 }}><Counter to={2200} suffix="+" /></div>
-            <h3 style={{ fontSize: isMobile ? 18 : 20, fontWeight: 700, lineHeight: 1.25, margin: '16px 0 8px' }}>Registered for the summit I launched in New York</h3>
-            <p style={{ fontSize: 14, lineHeight: 1.65, color: '#CFC4C4', margin: 0 }}>Wrote the go-to-market plan, pricing and revenue model for NEXTPredict, then helped fill the room: 1,600+ people from 1,000+ companies and 47 countries came to the first edition in October 2026, 65% of them director level or above.</p>
+            <div style={{ ...big, fontSize: isMobile ? 62 : 84 }}><Counter to={2500} suffix="+" /></div>
+            <h3 style={{ fontSize: isMobile ? 18 : 20, fontWeight: 700, lineHeight: 1.25, margin: '16px 0 8px' }}>Registrations for the summit I launched in New York</h3>
+            <p style={{ fontSize: 14, lineHeight: 1.65, color: '#CFC4C4', margin: 0 }}>Took NEXTPredict from a plan on paper to a packed house at Hudson Yards. I wrote the go-to-market, pricing and revenue model, then went out and filled the room: 1,600+ people from 1,000+ companies and 47 countries, 65% director level or above.</p>
             <WinChips dark items={['5 sponsorships opened', '16 speakers sourced', '340+ registrations via my codes', 'AI agents panel moderator']} />
           </motion.div>
         </div>
@@ -907,59 +907,61 @@ export default function App() {
 
       <div style={{ marginLeft: isMobile ? 0 : -20, width: isMobile ? '100%' : 'calc(100% + 20px)' }}>
         <Role defaultOpen={true} isMobile={isMobile} company="NEXT.io" title="Commercial Director" dates="Oct 2025 – Present" location="Singapore (remote)"
-          results={['€60K → €100K+ ACV', '€7M+ pipeline', '2,200+ registered, New York launch', '16 people, 3 teams']}
-          context="Promoted from Head of Media to establish and lead the company's first formal Commercial Department, reporting directly to the Managing Director. Direct reports have included the Sales Director, Marketing Director, Growth Marketing Manager, Community Manager, and CRM Specialist."
+          results={['€60K → €100K+ ACV', '€7M+ pipeline', '2,500+ registrations, New York launch', '16 people, 3 teams']}
+          context="Promoted from Head of Media to build and lead the company's first formal Commercial Department, reporting directly to the Managing Director. The person NEXT.io turns to when a team needs a leader, a launch needs selling or a system needs building. Direct reports have included the Sales Director, Marketing Director, Growth Marketing Manager, Community Manager, and CRM Specialist."
           bullets={[
-            'ACV & Margin Growth: Took average contract value from €60K to €100K+ (65%+) by overhauling pricing strategy and introducing tiered discount authorities, with an estimated 18% blended margin uplift.',
-            'Pipeline & Revenue Scale: Rebuilt CRM architecture to cleanly track and forecast a multi-vertical, €7M+ pipeline spanning Events, Media, and Community.',
-            'New Category Launch: Architected the full GTM for NEXTPredict, NEXT.io\'s institutional prediction-markets summit in New York: positioning, phased pricing ladder, two-layer revenue model, competitor benchmarking, and launch plan. The first edition in October 2026 drew 2,200+ registrations and 1,600+ people on site from 1,000+ companies and 47 countries.',
-            'In the Trenches: Personally opened five NEXTPredict sponsorships, sourced 16 speakers and moderators, brought in 340+ registrations through my own codes, and moderated the panel on AI agents as market participants.',
-            '2027 Commercial Plan: Rebuilt the commercial offer across 11 revenue lines, with interactive rate-card sites for the 2027 portfolio, ROI calculators, and a live reservations board for the sales team.',
-            'Autonomous AI Demand Engine: Designed and built a Claude-powered outreach engine that runs unattended every weekday: reconciling the mailbox against a living prospect ledger, scoring and selecting targets, researching personalised hooks from live sources, drafting voice-calibrated emails behind an automated linter, and shipping a daily sales brief with warm-reply handoff packets on a 24-hour SLA. Its market map now covers 2,100+ companies and 1,000+ people.',
-            'NEXT OS: Engineered a personal commercial operating system: scheduled AI routines pulling from HubSpot, Outlook, Fathom, Monday.com, and Bizzabo via MCP into an encrypted (AES-GCM) data layer, compiled twice daily into a deterministic editorial brief with a decision engine and calibration scorecard.',
-            'AI-Run CRM Clean-Up: Built a HubSpot cleaning agent that made 40,000+ record updates in a day and moved 22,000+ past event registrations into a structured model, with every irreversible change held for human approval.',
-            'Leading Five Teams: Has led Media, Sales, Marketing, CRM and Relationships, stepping in wherever the business needed a leader. Currently 16 people across three teams. Led the search for the Head of CRM & RevOps.',
-            'Marketing Restructure: Rebuilt marketing into a four-pillar model covering Brand, Events, Media, and Commercial. Recruited Director of Marketing and improved speed-to-lead.',
-            'Accountability & High Standards: Implemented the company\'s first formal OKR and KPI frameworks. Unafraid to make tough personnel decisions to benefit the business, with clear standards and a fair process.'
+            'Six-Figure Deals: Took average contract value from €60K to €100K+ (65%+) by tearing up informal pricing and installing tiered discount authorities, with an estimated 18% blended margin uplift on top.',
+            '€7M+ Pipeline Under Control: Rebuilt the CRM architecture so leadership can see, track and forecast a €7M+ pipeline across Events, Media and Community with confidence.',
+            'Category Launch in New York: Architected the full GTM for NEXTPredict, NEXT.io\'s institutional prediction-markets summit: positioning, phased pricing ladder, two-layer revenue model, competitor benchmarking and launch plan. The first edition in October 2026 drew 2,500+ registrations and packed the venue with 1,600+ people from 1,000+ companies and 47 countries, 65% of them director level or above.',
+            'Leads from the Front: Personally opened five NEXTPredict sponsorships, sourced 16 speakers and moderators, drove 340+ registrations through my own codes, and moderated the panel on AI agents as market participants.',
+            'Architect of the 2027 Plan: Rebuilt the entire commercial offer across 11 revenue lines, with interactive rate-card sites, ROI calculators and a live reservations board for the sales team.',
+            'Autonomous AI Demand Engine: Designed and built a Claude-powered sales engine that runs unattended every weekday: reconciling the mailbox against a living prospect ledger, scoring targets, researching personalised hooks from live sources, drafting voice-calibrated emails behind an automated linter, and shipping a daily sales brief with warm-reply handoffs on a 24-hour SLA.',
+            'NEXT OS: Engineered a full commercial operating system, the kind companies normally buy in. AI routines pull from HubSpot, Outlook, Fathom, Monday.com and Bizzabo into an encrypted data layer, compiled twice daily into one brief with a decision engine and a scorecard that checks past calls.',
+            'A Team of Nine AI Agents: Built specialised agents for deals, market intelligence, demand and sales enablement, plus a HubSpot agent that made 40,000+ record updates in a day and moved 22,000+ past registrations into a structured model.',
+            'The Go-To Leader: Has led five teams (Media, Sales, Marketing, CRM and Relationships), stepping up every time the business needed it. Currently 16 people across three teams. Led the search for the Head of CRM & RevOps.',
+            'Marketing Rebuilt: Redesigned marketing around four pillars (Brand, Events, Media and Commercial), recruited its Director and improved speed-to-lead.',
+            'High Standards: Introduced the company\'s first formal OKR and KPI frameworks. Makes the tough personnel decisions others avoid, with clear standards and a fair process.'
           ]}
         />
         <Role defaultOpen={true} isMobile={isMobile} company="NEXT.io" title="Head of Media" dates="May 2024 – Oct 2025" location="Remote"
           results={['€5M+ annualised', '3× in 18 months', '€400K–€500K a month affiliate']}
-          context="Recruited to lead a brand new Media team, created for the role and run as a P&L-owned business unit. Made it the company's most profitable division in 18 months."
+          context="Hired to lead a brand new Media team, created for the role and run as a P&L-owned business unit. Eighteen months later it was the company's most profitable division, and the promotion to Commercial Director followed."
           bullets={[
             'Brand New Team, 3× Revenue: Built the team and ran the P&L, growing the division 3× in 18 months to €5M+ annualised revenue and making it the company\'s most profitable business unit.',
-            'High-Margin Affiliate Engine: Scaled an SEO-driven affiliate channel to €400K–€500K in monthly revenue, the majority of the division, leveraging domain authority and premium backlinks.',
-            'Enterprise Product Launch: Spun up the Research & Insights division as a new high-margin revenue line, generating six-figure year-one revenue, closing enterprise deals at €80K–€100K+, and adding a recurring layer to the business.',
+            'Affiliate Revenue Machine: Scaled an SEO-driven affiliate channel to €400K–€500K in high-margin monthly revenue, the majority of the division, by turning domain authority and premium backlinks into a commercial asset.',
+            'Enterprise Product Launch: Created the Research & Insights line and took it to six-figure revenue in year one, closing enterprise deals at €80K–€100K+ and adding a recurring layer to the business.',
           ]}
         />
         <Role isMobile={isMobile} company="CloserStill Media" title="Global Marketing Manager / Editor of Techerati" dates="Aug 2022 – May 2024" location="London & Singapore"
           results={['+120% web traffic', '+135% LinkedIn followers']}
-          context="Managed a team of 6, leading content marketing and demand generation for the Tech Portfolio. Strategic bridge between European and APAC markets."
+          context="Led a team of 6 and ran content marketing and demand generation for the global Tech Portfolio while editing Techerati. The bridge between the European and APAC businesses."
           bullets={[
-            'Delivered culturally adapted GTM strategies bridging EMEA and APAC audiences across AI, SaaS, and Cybersecurity verticals.',
-            'Launched multi-market B2B content partnerships generating high-quality MQLs. Achieved 120% website traffic growth and 135% Linkedin follower uplift.',
+            'Audience More Than Doubled: Grew website traffic by 120% and LinkedIn followers by 135%.',
+            'Global GTM: Delivered culturally adapted go-to-market strategies across EMEA and APAC for AI, SaaS and Cybersecurity audiences.',
+            'Demand Generation: Launched multi-market B2B content partnerships that delivered high-quality MQLs to the sales teams.',
           ]}
         />
         <Role isMobile={isMobile} company="Microgaming" title="Head of Brand & Content (APAC)" dates="Mar 2021 – Aug 2022" location="Singapore"
           results={['+35% regional conversion', '$2.5M P&L', 'Team of 8']}
-          context="Managed a $2.5M APAC P&L and a cross-functional team of 8, driving end-to-end brand strategy and creative direction across the Asian market."
+          context="Ran a $2.5M APAC P&L and a cross-functional team of 8 for one of the biggest names in iGaming, owning brand strategy and creative direction across Asia."
           bullets={[
-            'Directed digital transformation projects across six companies, delivering measurable visibility gains and a 35% uplift in regional conversion rates across APAC.',
-            'Established scalable content ecosystems and brand playbooks across B2B2C channels.',
+            '35% Conversion Uplift: Directed digital transformation across six companies, lifting regional conversion rates by 35% and raising visibility across APAC.',
+            'Brand at Scale: Built the content ecosystems and brand playbooks that B2B2C channels across the region ran on.',
           ]}
         />
         <Role isMobile={isMobile} company="W.Media" title="Head of Production & Editorial (APAC)" dates="Feb 2019 – Mar 2021" location="Singapore"
           results={['300%+ web traffic', '$1.5M P&L', 'Team of 8']}
-          context="Reported directly to the CEO. Managed a $1.5M APAC P&L, hiring 4 key regional staff to build a high-performing team of 8."
+          context="Reported directly to the CEO. Ran a $1.5M APAC P&L and built a high-performing team of 8, personally hiring 4 key regional staff."
           bullets={[
-            'Spearheaded the pivot to digital-first models during the pandemic, delivering 300%+ growth in web traffic through regional virtual summits.',
-            'Strengthened B2B partnerships with Digital Realty, Equinix, and Keppel, securing renewed sponsorships and expanding APAC market share.',
+            'Turned a Crisis into Growth: When the pandemic shut live events, led the pivot to digital-first regional summits and grew web traffic by 300%+.',
+            'Blue-Chip Partnerships: Won renewed sponsorships from Digital Realty, Equinix and Keppel, expanding APAC market share.',
           ]}
         />
         <Role isMobile={isMobile} company="ComplyAdvantage" title="Marketing Executive (EMEA)" dates="May 2018 – Feb 2019" location="London"
+          results={['Global social strategy', 'Company-wide social selling']}
           context=""
           bullets={[
-            'Designed a unified global social strategy for this RegTech SaaS scale-up, introducing company-wide social selling enablement across Linkedin and Twitter.',
+            'Global From Day One: Designed a unified global social strategy for this RegTech SaaS scale-up and got the whole company social selling across LinkedIn and Twitter.',
           ]}
           isLast
         />
@@ -984,11 +986,11 @@ export default function App() {
           title="Founder" 
           dates="2026 – Present" 
           location="Singapore"
-          context="Strait Up Growth is a boutique consultancy I founded and run alongside my NEXT.io role. Embedded operator model serving lean teams across APAC and EMEA."
+          context="The Singapore consultancy I founded and run alongside NEXT.io. I embed with lean teams across APAC and EMEA and bring the same commercial and AI playbook that works at NEXT.io."
           bullets={[
-            'Fractional Commercial Leadership: Embeds as a hands-on commercial operator, building pipeline architecture, forecasting frameworks, and reporting infrastructure.',
-            'AI Fluency & Workflow Efficiency: Builds practical AI adoption inside teams across use cases, prompting habits, shared libraries, and automation workflows.',
-            'Growth, GTM & Market Expansion: Designs and executes GTM architecture for new ICPs, stalled channels, and cross-border moves.',
+            'Fractional Commercial Leadership: Director-level commercial firepower without the full-time hire: pipeline architecture, forecasting and reporting, built hands-on.',
+            'AI Fluency & Workflow Efficiency: Turns AI from a talking point into daily practice, with real use cases, shared prompt libraries and automated workflows.',
+            'Growth, GTM & Market Expansion: Opens new markets, revives stalled channels and takes products across borders.',
             'Client Impact: Delivered 30% operational efficiency uplift within 4 months for COL Web Pte Ltd. Engagement portfolio spans iGaming, SaaS, Tech, and Media.',
           ]}
           isLast
@@ -1001,10 +1003,10 @@ export default function App() {
     <>
       <SideSection title="Profile">
         <div style={{ fontSize: 13.5, color: '#3A3030', lineHeight: 1.75 }}>
-          <p style={{ marginBottom: 12 }}>Commercial leader with 8+ years building revenue infrastructure and GTM systems across APAC, EMEA, and LATAM.</p>
-          <p style={{ marginBottom: 12 }}>Known for building first formal commercial departments from scratch, launching new revenue verticals, scaling ACV through pricing discipline, and replacing developer bottlenecks with operator-built systems — from HubSpot, Airtable, and Make.com through to autonomous AI agents on Claude Code and MCP that run the demand engine unattended.</p>
-          <p style={{ marginBottom: 12 }}>Currently Commercial Director at NEXT.io, reporting to the Managing Director. Promoted from Head of Media after 18 months building the Media division to €5M+ annualised revenue. Now responsible for the full commercial P&L: pricing, pipeline, sales, and marketing across multiple verticals, after launching a new category summit in New York.</p>
-          <p>Senior APAC operating experience across two Singapore-based roles, managing regional P&Ls of $1.5M to $2.5M. Now living in Singapore, leading commercial teams across Europe and the Americas from here.</p>
+          <p style={{ marginBottom: 12 }}>Commercial leader with 8+ years building revenue engines across APAC, EMEA and the Americas.</p>
+          <p style={{ marginBottom: 12 }}>I set the strategy, sell it, lead the team and build the technology behind it. That combination is rare, and it is why I keep being handed the hardest jobs: new divisions, new categories, and teams that need a leader.</p>
+          <p style={{ marginBottom: 12 }}>Currently Commercial Director at NEXT.io, reporting to the Managing Director. Promoted after building Media into the company's most profitable division at €5M+ annualised. Now responsible for the full commercial P&L: pricing, pipeline, sales and marketing across multiple verticals, plus a new summit in New York that drew 2,500+ registrations in its first year.</p>
+          <p>Living in Singapore, where I also ran regional P&Ls of $1.5M to $2.5M across two earlier roles. I know the market, the culture and the people.</p>
         </div>
       </SideSection>
 
@@ -1137,7 +1139,7 @@ export default function App() {
                 Stuart <span style={{ color: OX }}>Crowley</span>
               </h1>
               <p style={{ fontSize: 15, color: MUTED, marginBottom: 16, fontWeight: 300 }}>
-                Commercial Leadership / Revenue Infrastructure <span style={{ color: TEXT, fontWeight: 600 }}>· GTM APAC + EMEA</span>
+                Commercial Director / Revenue Builder / AI Builder <span style={{ color: TEXT, fontWeight: 600 }}>· APAC + EMEA + Americas</span>
               </p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 24px', justifyContent: isMobile ? 'center' : 'flex-start' }}>
                 <a href="mailto:scrowley194@gmail.com" style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: 13, color: MUTED, textDecoration: 'none' }}>
@@ -1161,11 +1163,11 @@ export default function App() {
       {/* ── STATS STRIP ── */}
       <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5, duration: 0.8 }} style={{ borderBottom: `1px solid ${BORDER}`, background: '#FDFAF7', width: '100%', overflow: 'hidden' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto', padding: isMobile ? '0' : '0 56px', display: isMobile ? 'grid' : 'flex', gridTemplateColumns: isMobile ? '1fr 1fr' : 'none', width: '100%' }}>
-          <StatCard index={0} isMobile={isMobile} value={5}  prefix="€" suffix="M+" label="Annualised Revenue" sub="Media division impact" />
-          <StatCard index={1} isMobile={isMobile} value={7}  prefix="€" suffix="M+" label="Active Pipeline Built" sub="HubSpot, overhauled" />
+          <StatCard index={0} isMobile={isMobile} value={5}  prefix="€" suffix="M+" label="Annualised Revenue" sub="Most profitable division" />
+          <StatCard index={1} isMobile={isMobile} value={7}  prefix="€" suffix="M+" label="Active Pipeline Built" sub="Rebuilt and forecastable" />
           <StatCard index={2} isMobile={isMobile} value={3}  suffix="×"           label="Media Division Growth" sub="Within 18 months" />
-          <StatCard index={3} isMobile={isMobile} value={65} suffix="%+"          label="ACV Growth"            sub="Pricing strategy overhaul" />
-          <StatCard index={4} isMobile={isMobile} value={8}  suffix="+ yrs"       label="Commercial Leadership" sub="B2B SaaS & Media" />
+          <StatCard index={3} isMobile={isMobile} value={65} suffix="%+"          label="ACV Growth"            sub="€60K to six figures" />
+          <StatCard index={4} isMobile={isMobile} value={40} suffix="K+"          label="CRM Fixes in One Day"  sub="By an AI agent I built" />
           <div style={{ flex: 1, padding: isMobile ? '24px 16px' : '32px 24px', textAlign: 'center', minWidth: 0, zIndex: 1 }}>
             <div style={{ fontSize: isMobile ? 24 : 26, fontWeight: 800, color: OX, lineHeight: 1 }}>APAC</div>
             <div style={{ fontSize: 11, color: MUTED, marginTop: 8, fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.05em' }}>Regional Base</div>

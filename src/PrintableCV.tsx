@@ -12,7 +12,7 @@ export default function PrintableCV() {
         <div className="header">
           <div className="header-text">
             <div className="name">Stuart Crowley</div>
-            <div className="title-line">Commercial Director &nbsp;·&nbsp; B2B SaaS, Tech &amp; Media &nbsp;·&nbsp; APAC GTM &amp; Revenue Scaling</div>
+            <div className="title-line">Commercial Director &nbsp;·&nbsp; Revenue Builder &nbsp;·&nbsp; AI Builder &nbsp;·&nbsp; APAC, EMEA &amp; Americas</div>
             <div className="contact-grid">
               <span className="pill location">Based in Singapore &nbsp;·&nbsp; COMPASS Eligible</span>
               <span className="pill">+44 7818 070529</span>
@@ -31,21 +31,20 @@ export default function PrintableCV() {
         <div className="section profile">
           <div className="section-title">Profile</div>
           <p>
-            Commercial leader with 8+ years building net-new revenue engines and GTM strategies across B2B SaaS,
-            Technology, and Media in APAC, EMEA, and LATAM. Specialise in converting commercial chaos into
-            governance-grade frameworks: architecting scalable pipelines, defining SaaS/Media pricing strategies,
-            and aligning sales–marketing–CRM operations for aggressive growth.
+            Commercial leader with 8+ years building revenue engines across B2B SaaS, Technology and Media in APAC,
+            EMEA and the Americas. Sets the strategy, sells it, leads the team and builds the technology behind it: a
+            rare combination, trusted with new divisions, new categories and teams that need a leader.
           </p>
           <p>
-            Currently Commercial Director at NEXT.io, reporting to the Managing Director. Built the company's first
-            formal commercial and media departments from the ground up. Track record of driving Average Contract
-            Value (ACV) from €60K to €100K+, scaling high-margin affiliate revenue to{' '}
-            <strong>€400K–€500K a month</strong>, and launching a new category summit in New York, while personally
-            building the AI systems the commercial operation runs on.
+            Currently Commercial Director at NEXT.io, reporting to the Managing Director. Built a brand new Media team
+            into the company's most profitable division at <strong>€5M+ annualised</strong>, took average contract
+            value from €60K to six figures, scaled affiliate revenue to <strong>€400K–€500K a month</strong>, and
+            launched a New York summit that drew <strong>2,500+ registrations</strong> in its first year, while
+            personally building the AI systems the commercial operation runs on.
           </p>
           <p>
-            Lived and worked in Singapore from 2019 to 2022 across two senior APAC roles, managing
-            multi-million-dollar regional P&amp;Ls and local teams. Now living in Singapore again.
+            Living in Singapore, with two earlier Singapore-based roles running multi-million-dollar regional
+            P&amp;Ls and local teams.
           </p>
         </div>
 
@@ -54,9 +53,9 @@ export default function PrintableCV() {
           <div className="section-title">Signature Wins</div>
           <div className="wins">
             {[
-              ['€5M+', 'Built NEXT.io\'s most profitable division, growing Media 3× in 18 months'],
-              ['2,200+', 'Registered for the summit I launched in New York, with 1,600+ on site'],
-              ['65%+', 'Growth in average contract value, from €60K to €100K+, with better margins'],
+              ['€5M+', 'Built NEXT.io\'s profit engine, growing Media 3× in 18 months'],
+              ['2,500+', 'Registrations for the summit I launched in New York, with 1,600+ on site'],
+              ['65%+', 'Growth in average contract value, from €60K to six figures, with better margins'],
               ['10+', 'AI systems designed, shipped and run hands-on, including nine AI agents'],
               ['40,000+', 'CRM record updates made in a day by a cleaning agent I built'],
               ['5', 'Teams led at NEXT.io: Media, Sales, Marketing, CRM and Relationships'],
@@ -111,34 +110,31 @@ export default function PrintableCV() {
             </div>
             <div className="role-position">Commercial Director</div>
             <div className="role-context">
-              Promoted to establish and lead the company's first formal Commercial Department, reporting directly
-              to the Managing Director. Has led five teams (Media, Sales, Marketing, CRM and Relationships),
-              currently 16 people across three. Direct reports have included the Sales Director and Marketing Director.
-              Accountable for P&amp;L, pipeline architecture, pricing strategy, and multi-vertical product expansion.
+              Promoted to build and lead the company's first formal Commercial Department, reporting directly to the
+              Managing Director. The person NEXT.io turns to when a team needs a leader: has led five (Media, Sales,
+              Marketing, CRM and Relationships), currently 16 people across three. Accountable for P&amp;L, pipeline,
+              pricing and multi-vertical expansion.
             </div>
             <ul className="role-achievements">
               <li>
-                <strong>ACV &amp; Margin Growth:</strong> Drove Average Contract Value (ACV) from €60K to over
-                €100K by overhauling pricing strategies. Introduced tiered discount authorities, replacing
-                informal norms and driving an estimated <strong>18% blended margin uplift</strong>.
+                <strong>Six-Figure Deals:</strong> Took average contract value from €60K to €100K+ by tearing up
+                informal pricing and installing tiered discount authorities, driving an estimated <strong>18% blended margin uplift</strong>.
               </li>
               <li>
-                <strong>Pipeline Forecasting &amp; CRM Rigour:</strong> Overhauled HubSpot commercial intelligence
-                across a multi-vertical <strong>€7M+ active pipeline</strong> spanning Events, Media, and
-                Community. Improved coverage ratios and forecasting
-                accuracy by resolving unclassified deal aging and funnel breakdowns.
+                <strong>Pipeline Under Control:</strong> Rebuilt HubSpot so leadership can see, track and forecast a{' '}
+                <strong>€7M+ active pipeline</strong> across Events, Media and Community, with stronger coverage and
+                forecasting accuracy.
               </li>
               <li>
-                <strong>Marketing Restructure:</strong> Rebuilt marketing into a four-pillar model (Brand, Event,
-                Media, Commercial). Recruited Director of Marketing, improving speed-to-lead and reducing
-                cost-per-MQL.
+                <strong>Marketing Rebuilt:</strong> Redesigned marketing around four pillars (Brand, Event, Media,
+                Commercial) and recruited its Director, improving speed-to-lead and reducing cost-per-MQL.
               </li>
               <li>
-                <strong>New Category Launch:</strong> Architected the full GTM for NEXTPredict, NEXT.io's
-                institutional prediction-markets summit in New York: positioning, phased pricing ladder and
+                <strong>Category Launch in New York:</strong> Architected the full GTM for NEXTPredict, NEXT.io's
+                institutional prediction-markets summit: positioning, phased pricing ladder and
                 two-layer revenue model. The first edition (Oct 2026) drew{' '}
-                <strong>2,200+ registrations and 1,600+ people on site from 1,000+ companies</strong>. Personally opened five sponsorships, sourced
-                16 speakers and moderators, and brought in 340+ registrations.
+                <strong>2,500+ registrations and packed the venue with 1,600+ people from 1,000+ companies</strong>. Personally opened five sponsorships, sourced
+                16 speakers and moderators, and drove 340+ registrations.
               </li>
               <li>
                 <strong>Autonomous AI Demand Engine:</strong> Designed and built a Claude-powered outreach engine
@@ -147,17 +143,17 @@ export default function PrintableCV() {
                 daily sales brief. Its market map covers 2,100+ companies.
               </li>
               <li>
-                <strong>NEXT OS:</strong> Engineered a personal commercial operating system: scheduled AI
+                <strong>NEXT OS:</strong> Engineered a full commercial operating system, the kind companies buy in: AI
                 routines pulling from HubSpot, Outlook, Fathom, Monday.com, and Bizzabo via MCP into an
                 encrypted data layer, compiled twice daily into one brief with a decision engine.
               </li>
               <li>
-                <strong>AI Agent Team &amp; CRM Clean-Up:</strong> Built nine specialised agents for deals, market
+                <strong>A Team of Nine AI Agents:</strong> Built specialised agents for deals, market
                 intelligence, demand and sales enablement, with evals and a human send gate, plus a HubSpot
                 cleaning agent that made <strong>40,000+ record updates in a day</strong>.
               </li>
               <li>
-                <strong>2027 Commercial Plan:</strong> Rebuilt the commercial offer across 11 revenue lines, with
+                <strong>Architect of the 2027 Plan:</strong> Rebuilt the entire commercial offer across 11 revenue lines, with
                 interactive rate-card sites and a live reservations board for the sales team.
               </li>
             </ul>
@@ -170,17 +166,17 @@ export default function PrintableCV() {
             </div>
             <div className="role-position">Head of Media</div>
             <div className="role-context">
-              Recruited to lead a brand new Media team, created for the role. Transformed the division into the company's
-              most profitable business unit within 18 months.
+              Hired to lead a brand new Media team, created for the role. Eighteen months later it was the company's
+              most profitable division, and the promotion to Commercial Director followed.
             </div>
             <ul className="role-achievements">
               <li>
-                <strong>High-Margin Affiliate Engine:</strong> Built an SEO-driven affiliate module leveraging
+                <strong>Affiliate Revenue Machine:</strong> Built an SEO-driven affiliate engine on
                 domain authority and premium backlinks, scaling this net-new channel to{' '}
                 <strong>€400K–€500K in monthly revenue</strong>.
               </li>
               <li>
-                <strong>Recurring Revenue Products:</strong> Launched the Research &amp; Insights division,
+                <strong>Enterprise Product Launch:</strong> Created the Research &amp; Insights division,
                 securing enterprise deals at <strong>€80K–€100K+</strong> and supporting client retention across the
                 company.
               </li>
@@ -199,17 +195,17 @@ export default function PrintableCV() {
             </div>
             <div className="role-position">Global Marketing Manager &nbsp;·&nbsp; Editor of Techerati</div>
             <div className="role-context">
-              Managed a team of 6, leading content marketing and demand generation for the Tech Portfolio.
-              Strategic bridge between European and APAC markets.
+              Led a team of 6 and ran content marketing and demand generation for the global Tech Portfolio while
+              editing Techerati. The bridge between the European and APAC businesses.
             </div>
             <ul className="role-achievements">
               <li>
-                Delivered culturally adapted GTM strategies bridging EMEA and APAC audiences across AI, SaaS,
-                and Cybersecurity verticals.
+                <strong>Audience More Than Doubled:</strong> Grew website traffic by <strong>120%</strong> and LinkedIn
+                followers by <strong>135%</strong>.
               </li>
               <li>
-                Launched multi-market B2B content partnerships generating high-quality MQLs. Achieved{' '}
-                <strong>120% website traffic growth and 135% LinkedIn follower uplift</strong>.
+                <strong>Global GTM:</strong> Took AI, SaaS and Cybersecurity campaigns across EMEA and APAC, with
+                multi-market content partnerships delivering high-quality MQLs.
               </li>
             </ul>
           </div>
@@ -221,16 +217,17 @@ export default function PrintableCV() {
             </div>
             <div className="role-position">Head of Brand &amp; Content (APAC)</div>
             <div className="role-context">
-              Managed an APAC P&amp;L of ~$2.5M and a cross-functional team of 8, driving end-to-end brand
-              strategy and creative direction across the Asian market.
+              Ran an APAC P&amp;L of ~$2.5M and a cross-functional team of 8 for one of the biggest names in iGaming,
+              owning brand strategy and creative direction across Asia.
             </div>
             <ul className="role-achievements">
               <li>
-                Directed digital transformation projects across six companies, delivering measurable visibility
-                gains and a <strong>35% uplift in regional conversion rates</strong> across APAC.
+                <strong>35% Conversion Uplift:</strong> Directed digital transformation across six companies, lifting
+                regional conversion rates by <strong>35%</strong> across APAC.
               </li>
               <li>
-                Established scalable content ecosystems and brand playbooks across B2B2C channels.
+                <strong>Brand at Scale:</strong> Built the content ecosystems and brand playbooks that B2B2C channels
+                across the region ran on.
               </li>
             </ul>
           </div>
@@ -242,17 +239,17 @@ export default function PrintableCV() {
             </div>
             <div className="role-position">Head of Production &amp; Editorial (APAC)</div>
             <div className="role-context">
-              Reported directly to the CEO. Managed an APAC P&amp;L of ~$1.5M, hiring 4 key regional staff
-              to build a high-performing team of 8.
+              Reported directly to the CEO. Ran an APAC P&amp;L of ~$1.5M and built a high-performing team of 8,
+              personally hiring 4 key regional staff.
             </div>
             <ul className="role-achievements">
               <li>
-                Strengthened B2B partnerships with <strong>Digital Realty, Equinix, and Keppel</strong>,
-                securing renewed sponsorships and expanding APAC market share.
+                <strong>Turned a Crisis into Growth:</strong> When the pandemic shut live events, led the pivot to
+                digital-first regional summits and grew web traffic by <strong>300%+</strong>.
               </li>
               <li>
-                Spearheaded the pivot to digital-first models during the pandemic, delivering{' '}
-                <strong>300%+ growth in web traffic</strong> through regional virtual summits.
+                <strong>Blue-Chip Partnerships:</strong> Won renewed sponsorships from Digital Realty, Equinix and
+                Keppel, expanding APAC market share.
               </li>
             </ul>
           </div>
@@ -265,8 +262,8 @@ export default function PrintableCV() {
             <div className="role-position">Marketing Executive (EMEA)</div>
             <ul className="role-achievements">
               <li>
-                Designed a unified global social strategy for this RegTech SaaS scale-up, introducing
-                company-wide social selling enablement across LinkedIn and Twitter.
+                <strong>Global From Day One:</strong> Designed a unified global social strategy for this RegTech SaaS
+                scale-up and got the whole company social selling across LinkedIn and Twitter.
               </li>
             </ul>
           </div>
@@ -282,9 +279,8 @@ export default function PrintableCV() {
             </div>
             <div className="role-position">Founder</div>
             <div className="role-context">
-              Boutique consultancy run alongside the NEXT.io role. Embedded operator model serving lean teams
-              across APAC and EMEA: fractional commercial leadership, AI fluency and workflow efficiency, and
-              GTM architecture for new ICPs and cross-border moves.
+              The Singapore consultancy I founded and run alongside NEXT.io. Director-level commercial leadership, AI
+              adoption and market entry for lean teams across APAC and EMEA, without the full-time hire.
             </div>
             <ul className="role-achievements">
               <li>
